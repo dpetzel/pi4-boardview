@@ -1385,7 +1385,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10R"
 			(at 101.6 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1429,7 +1429,7 @@
 				)
 			)
 		)
-		(property "Source" "Reduced"
+		(property "Source" "Reduced Schematic"
 			(at 99.06 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -1512,6 +1512,17 @@
 			)
 		)
 		(property "Description" "4u7 6.3V 20%"
+			(at 102.87 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Reduced Schematic"
 			(at 102.87 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -1671,6 +1682,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 73.66 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Reduced Schematic"
 			(at 73.66 110.49 0)
 			(hide yes)
 			(show_name no)
