@@ -10,7 +10,7 @@ fp-info-cache
 _restore_backup_*/
 .history/
 
-# Generated boardview (built by CI to GitHub Pages; locally: tools/build_site.py or tools/boardview.py)
+# Generated boardview (built by CI with dpetzel/kicad-boardview to GitHub Pages; locally: boardview.py site)
 _site/
 */boardview/*.html
 */boardview/*.brd

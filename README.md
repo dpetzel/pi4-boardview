@@ -34,9 +34,8 @@ the last digit of the code is the revision (`c03114` = rev 1.4, `c03115` = rev 1
 | `1.4/*.kicad_sch`, `1.4/pi4_rev_1.4.kicad_sym` | Rev 1.4 schematic (root sheet plus `board_only` and `top_ics` sub-sheets) and its symbols |
 | `1.5/pi4_rev_1.5.kicad_sch` | Rev 1.5 schematic (so far the DA9090 PMIC and C13) |
 | `lib/pi4_common.pretty/`, `lib/pi4_common.kicad_sym` | Footprints and symbols shared by all revisions (`${KIPRJMOD}/../lib` in each revision's lib tables), including both PMICs: MxL7704 (rev 1.4 and earlier) and DA9090 (rev 1.5) |
-| `tools/boardview.py`, `tools/template.html` | Exporter for one board (HTML viewer + `.brd`) and the viewer it fills in |
-| `tools/build_site.py`, `tools/index.html` | Builds every revision plus the landing page that lists them |
-| `.github/workflows/boardview.yml` | CI: builds the boardviews and deploys them to Pages |
+| `boardview.toml` | Boardview settings: title, landing-page intro, repo link, disclaimer |
+| `.github/workflows/boardview.yml` | CI: builds the boardviews with [kicad-boardview](https://github.com/dpetzel/kicad-boardview) and deploys them to Pages |
 
 The boardview files are build output and not committed.
 
@@ -45,7 +44,7 @@ The boardview files are build output and not committed.
 Make a folder named after the revision (e.g. `1.2/`) holding one KiCad project, `pi4_rev_1.2.kicad_pcb` with the
 board photos embedded as reference images. Scale and place the photos so the mounting holes land where rev 1.4's do (top-left
 hole at (103.5, 78.5) mm, 58 x 49 mm pattern): all revisions then share one coordinate frame and parts can be copied
-between them. `build_site.py` picks up every top-level folder named like a version number,
+between them. The build picks up every top-level folder named like a version number,
 so the new revision appears on the site and in every viewer's revision switcher on the next push. Add it to the table
 above.
 
@@ -60,22 +59,23 @@ your change before it's merged.
 
 ### Building locally
 
-The exporter needs KiCad's `pcbnew` Python module. With Docker:
+The boardviews are built by [kicad-boardview](https://github.com/dpetzel/kicad-boardview), which needs KiCad's
+`pcbnew` Python module. Clone it next to this repo, then with Docker:
 
 ```sh
-docker run --rm -v "$PWD":/w -w /w kicad/kicad:10.0 python3 tools/build_site.py
+docker run --rm -v "$PWD/..":/w -w /w/pi4-boardview kicad/kicad:10.0 python3 ../kicad-boardview/boardview.py site
 ```
 
 or with the Python bundled with KiCad (on Windows, `"C:\Program Files\KiCad\10.0\bin\python.exe"`):
 
 ```sh
-python3 tools/build_site.py                       # all revisions -> _site/ (open _site/index.html)
-python3 tools/boardview.py 1.4/pi4_rev_1.4.kicad_pcb   # one board -> 1.4/boardview/
+python3 ../kicad-boardview/boardview.py site                                # all revisions -> _site/, as CI builds it
+python3 ../kicad-boardview/boardview.py export 1.4/pi4_rev_1.4.kicad_pcb   # one board -> 1.4/boardview/
 ```
 
-Options for both: `-o DIR`, `--no-photo`, `--kicad-nets-only` (skip nets derived from copper; see the notes at the top
-of `tools/boardview.py`). The revision switcher only shows when the site is served over http(s), e.g.
-`python3 -m http.server -d _site`. KiCad exports the last *saved* board, so save before building.
+The revision switcher only shows when the site is served over http(s), e.g. `python3 -m http.server -d _site`. KiCad
+exports the last *saved* board, so save before building. See kicad-boardview's README for the options and board
+conventions.
 
 ## License
 
