@@ -637,5 +637,321 @@
    "Notes": "10R per rpi.dpetzel.info, which notes boards reportedly boot with it bridged. Feeds the FPF1320 power switch (ID 50, not entered: pinout not verified)."
   },
   "dnp": false
+ },
+ {
+  "ref": "TP18",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 177.24,
+  "y": 123.28,
+  "rot": 180.0,
+  "side": "B",
+  "exclude_from_bom": false,
+  "path": "/5d31e579-feaf-4f80-87ab-e43dc4e0ad19",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 0 V powered, 0 V OS idle, OL to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "TP19",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 177.32,
+  "y": 120.77,
+  "rot": 180.0,
+  "side": "B",
+  "exclude_from_bom": false,
+  "path": "/0cabf38a-d199-45ed-b728-6a369d2af15a",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 0 V powered, 0 V OS idle, OL to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "TP20",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 177.36,
+  "y": 118.31,
+  "rot": 180.0,
+  "side": "B",
+  "exclude_from_bom": false,
+  "path": "/82fd26c6-e3ae-4c40-85fa-a661d1ab8ea6",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.5 photo. GND from the 0 R reading to ground.",
+   "Notes": "Rev 1.5 reference: 0 V powered, 0 V OS idle, 0.2 R to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "J10",
+  "lib": "pi4_common",
+  "fp": "RJ45_MagJack_LPJG0926_Layout",
+  "x": 177.05,
+  "y": 85.395,
+  "rot": 90.0,
+  "side": "F",
+  "lib_dir": "../lib/pi4_common.pretty",
+  "path": "/35021aca-2c32-40c6-8987-04234ea2b1a5",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "GIGABIT ETHERNET",
+  "fields": {
+   "Ref Source": "Reduced",
+   "Evidence": "At the rev 1.4 position on the rev 1.5 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "J12",
+  "lib": "pi4_common",
+  "fp": "USB_A_Stack_18P_Pi4_USB3",
+  "x": 175.47,
+  "y": 104.05,
+  "rot": 0,
+  "side": "F",
+  "lib_dir": "../lib/pi4_common.pretty",
+  "path": "/d000833e-266b-4176-86ff-8dc4f729a35f",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "Conn_USB_A_Stack_18P",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "At the rev 1.4 position on the rev 1.5 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "J11",
+  "lib": "pi4_common",
+  "fp": "USB_A_Stack_8P_Pi4_USB2",
+  "x": 174.7,
+  "y": 121.73,
+  "rot": 0,
+  "side": "F",
+  "lib_dir": "../lib/pi4_common.pretty",
+  "path": "/2227ded4-525b-463f-8624-df37233b43f7",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "Conn_USB_A_Stack_8P",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "At the rev 1.4 position on the rev 1.5 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "J6",
+  "lib": "pi4_common",
+  "fp": "HDMI_Micro-D_Hybrid_10SMD_9TH_Pi4",
+  "x": 125.89,
+  "y": 129.96,
+  "rot": 0.0,
+  "side": "F",
+  "lib_dir": "../lib/pi4_common.pretty",
+  "path": "/5b830dd0-499c-4ca9-9c51-c5a1aa1ba40a",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "MICRO HDMI 0",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "At the rev 1.4 position on the rev 1.5 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "J13",
+  "lib": "pi4_common",
+  "fp": "HDMI_Micro-D_Hybrid_10SMD_9TH_Pi4",
+  "x": 139.46,
+  "y": 129.9,
+  "rot": 0.0,
+  "side": "F",
+  "lib_dir": "../lib/pi4_common.pretty",
+  "path": "/2d1698e9-9425-4d4f-a264-89d18e05dd9c",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "MICRO HDMI 1",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "At the rev 1.4 position on the rev 1.5 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "J3",
+  "lib": "pi4_common",
+  "fp": "FFC_2x15_P1.0mm_Dual_Row_Pi4",
+  "x": 146.42,
+  "y": 119.59,
+  "rot": 0.0,
+  "side": "F",
+  "lib_dir": "../lib/pi4_common.pretty",
+  "path": "/c3fb4431-d544-49ff-928a-2ffc6da46473",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "CAMERA",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "At the rev 1.4 position on the rev 1.5 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "J4",
+  "lib": "pi4_common",
+  "fp": "FFC_2x15_P1.0mm_Dual_Row_Pi4",
+  "x": 103.77,
+  "y": 102.94,
+  "rot": 180.0,
+  "side": "F",
+  "lib_dir": "../lib/pi4_common.pretty",
+  "path": "/33e8c108-5c87-4309-9aab-3f17a7d5e3eb",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "DISPLAY",
+  "fields": {
+   "Ref Source": "Reduced",
+   "Evidence": "At the rev 1.4 position on the rev 1.5 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "J7",
+  "lib": "pi4_common",
+  "fp": "Jack_AV_MTCONN_5TH_Pi4",
+  "x": 154.06,
+  "y": 125.42,
+  "rot": 0.0,
+  "side": "F",
+  "lib_dir": "../lib/pi4_common.pretty",
+  "path": "/c8d86f41-a6a9-4a87-8137-ece83572a56e",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "A/V JACK",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "At the rev 1.4 position on the rev 1.5 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "J8",
+  "lib": "Connector_PinHeader_2.54mm",
+  "fp": "PinHeader_2x20_P2.54mm_Vertical",
+  "x": 108.335,
+  "y": 79.445,
+  "rot": 90.0,
+  "side": "F",
+  "path": "/114151eb-8eab-4932-b161-c544f3dbd9d5",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "GPIO EXPANSION",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "At the rev 1.4 position on the rev 1.5 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "J14",
+  "lib": "Connector_PinHeader_2.54mm",
+  "fp": "PinHeader_2x02_P2.54mm_Vertical",
+  "x": 160.31,
+  "y": 83.42,
+  "rot": 0.0,
+  "side": "F",
+  "path": "/2723af57-8347-48c6-b5dc-e4b4999ce5ce",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "PoE HEADER",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "At the rev 1.4 position on the rev 1.5 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "U9003",
+  "lib": "pi4_common",
+  "fp": "QFN-36_6x6mm_P0.5mm_NoEP_BCM54213PE",
+  "x": 158.48,
+  "y": 92.972,
+  "rot": 90.0,
+  "side": "F",
+  "lib_dir": "../lib/pi4_common.pretty",
+  "path": "/8df39847-f6c8-4499-8ede-102f01231918",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "BCM54213PE",
+  "fields": {
+   "Ref Source": "Assigned",
+   "Evidence": "QFN-36 Ethernet PHY at the rev 1.4 position on the rev 1.5 top photo; pads line up. Marking not legible on this photo: part as rev 1.4 (BCM54213PE read there). Pinout not public, so pins are numbered only."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "U9002",
+  "lib": "Package_BGA",
+  "fp": "BGA-200_10x14.5mm_Layout12x22_P0.8x0.65mm",
+  "x": 144.63,
+  "y": 98.35,
+  "rot": 0.0,
+  "side": "F",
+  "path": "/d1a97dc6-1e2a-4cac-88a4-ed633d9799ff",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "LPDDR4",
+  "fields": {
+   "Ref Source": "Assigned",
+   "Evidence": "200-ball LPDDR4 package at the rev 1.4 position on the rev 1.5 top photo; outline lines up. Marking not legible, so the exact part is unknown.",
+   "Notes": "RAM size of the photographed board unknown. Symbol uses the JEDEC 200-ball dual-channel x32 ballout (pin map from rev 1.4 Micron MT53E2G32D4NQ)."
+  },
+  "dnp": false
  }
 ]

@@ -98,6 +98,8 @@ for rev in ('1.1', '1.2'):
             e['lib_dir'] = PC
         if p['ref'].startswith('TP'):
             e['exclude_from_bom'] = False
+        if p['ref'] in ('J11', 'J12'):     # top-side parts (through-hole pins); footprint drawn from the top
+            e['side'], e['rot'] = 'F', 0
         pl.append(e)
     json.dump(spec, open('%s/pi4_rev_%s.spec.json' % (OUT, rev), 'w'), indent=1)
     json.dump(pl, open('%s/pi4_rev_%s.placements.json' % (OUT, rev), 'w'), indent=1)

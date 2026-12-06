@@ -22,7 +22,7 @@ real boards), published as interactive boardviews for repair work. Each board re
 | 1.1 | [pi4-boardview/1.1/](https://dpetzel.github.io/pi4-boardview/1.1/) | [HTML](https://dpetzel.github.io/pi4-boardview/1.1/pi4_rev_1.1-boardview.html) · [.brd](https://dpetzel.github.io/pi4-boardview/1.1/pi4_rev_1.1.brd) | Started from photos only: connectors, ICs, crystals, test points (rail nets), J2 at rev 1.4 positions checked on the photo. See [Rev 1.1 and 1.2](#rev-11-and-12) |
 | 1.2 | [pi4-boardview/1.2/](https://dpetzel.github.io/pi4-boardview/1.2/) | [HTML](https://dpetzel.github.io/pi4-boardview/1.2/pi4_rev_1.2-boardview.html) · [.brd](https://dpetzel.github.io/pi4-boardview/1.2/pi4_rev_1.2.brd) | Started from photos only: connectors, ICs, crystals, test points (rail nets), J2 at rev 1.4 positions checked on the photo. See [Rev 1.1 and 1.2](#rev-11-and-12) |
 | 1.4 | [pi4-boardview/1.4/](https://dpetzel.github.io/pi4-boardview/1.4/) | [HTML](https://dpetzel.github.io/pi4-boardview/1.4/pi4_rev_1.4-boardview.html) · [.brd](https://dpetzel.github.io/pi4-boardview/1.4/pi4_rev_1.4.brd) | In progress |
-| 1.5 | [pi4-boardview/1.5/](https://dpetzel.github.io/pi4-boardview/1.5/) | [HTML](https://dpetzel.github.io/pi4-boardview/1.5/pi4_rev_1.5-boardview.html) · [.brd](https://dpetzel.github.io/pi4-boardview/1.5/pi4_rev_1.5.brd) | Started: DA9090 PMIC, C13, test points (linked, rail nets), J2, crystals, BCM2711, VL805 |
+| 1.5 | [pi4-boardview/1.5/](https://dpetzel.github.io/pi4-boardview/1.5/) | [HTML](https://dpetzel.github.io/pi4-boardview/1.5/pi4_rev_1.5-boardview.html) · [.brd](https://dpetzel.github.io/pi4-boardview/1.5/pi4_rev_1.5.brd) | Started: DA9090 PMIC, C13, test points (linked, rail nets), J2, crystals, BCM2711, VL805, connectors, RAM, Ethernet PHY |
 
 The HTML viewer is self-contained and works offline; the `.brd` is for
 [OpenBoardView](https://github.com/OpenBoardView/OpenBoardView). To find a board's revision, run `grep Revision /proc/cpuinfo` on it:
@@ -34,7 +34,7 @@ the last digit of the code is the revision (`c03111` = rev 1.1, `c03112` = rev 1
 |---|---|
 | `1.1/`, `1.2/`, `1.4/`, `1.5/` | One KiCad project per board revision (`pi4_rev_<rev>.kicad_pcb`, `.kicad_pro`, `.kicad_sch`). Top and bottom photos are embedded in each board as reference images (Eco1.User = top, Eco2.User = bottom) |
 | `1.4/*.kicad_sch`, `1.4/pi4_rev_1.4.kicad_sym` | Rev 1.4 schematic (root sheet plus `board_only` and `top_ics` sub-sheets) and its symbols |
-| `1.5/pi4_rev_1.5.kicad_sch` | Rev 1.5 schematic: DA9090 PMIC, C13, test points with rail nets, J2, 54/25 MHz crystals, BCM2711, VL805 |
+| `1.5/pi4_rev_1.5.kicad_sch` | Rev 1.5 schematic: DA9090 PMIC, C13, test points with rail nets, J2, 54/25 MHz crystals, BCM2711, VL805, connectors, RAM, Ethernet PHY |
 | `1.1/pi4_rev_1.1.kicad_sch`, `1.2/pi4_rev_1.2.kicad_sch` | Rev 1.1 / 1.2 schematics: one sheet each, built from `tools/underlay/data/pi4_rev_<rev>.spec.json` |
 | `tools/underlay/` | Scripts that add symbols (`sch_add.py`), place their footprints (`place.py`) and copy schematic nets to pads (`sync_nets.py`); `data/*.placements.json` holds the board positions |
 | `tools/underlay/olderrevs/` | Rev 1.1 / 1.2 build: `build_specs.py` (parts and positions from rev 1.4), `skeleton.py` (empty project), `embed_underlays.py` (photo warp + embed); `data/pi4_rev_<rev>.underlay.json` holds the hole-ring fits and the resulting photo transforms |
@@ -88,6 +88,8 @@ Built from photos only. No rev 1.1 or 1.2 board is on hand, so nothing on these 
   * `Pi4_USB-C_Power`, `Pi4_FFC_30P`, `Pi4_Micro_HDMI`, `Pi4_AV_Jack`, `Pi4_RJ45_MagJack` and `LPDDR4_200FBGA_x32`;
   * the A/V jack's unmapped pins are numbered A, B and G to match its footprint pads;
   * the USB-C shell pins are marked as jumpered (one shell).
+* **Also added to rev 1.5.** The same connectors, the RAM, the Ethernet PHY and TP18–TP20, with the same checks on the rev 1.5 photos (`olderrevs/add_to_15.py`). Rev 1.5 already had J1 and the SD socket.
+* **USB stacks on top.** J11 and J12 are top-side parts with through-hole pins, like J10. Their footprints are drawn from the top, and they sit on F.Cu on every revision that has them (1.1, 1.2, 1.4, 1.5). Every pad stayed on its hole when they were moved (`olderrevs/usb_to_top.py`).
 * **Checks.** Schematic parity is 0 on both boards. ERC shows only unconnected-pin warnings, plus one library-mismatch warning that KiCad raises for jumpered pins.
 
 ## Contributing

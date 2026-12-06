@@ -768,8 +768,8 @@
   "fp": "USB_A_Stack_18P_Pi4_USB3",
   "x": 175.47,
   "y": 104.05,
-  "rot": 0.0,
-  "side": "B",
+  "rot": 0,
+  "side": "F",
   "lib_dir": "../lib/pi4_common.pretty",
   "path": "/cd967dc7-b906-4466-89eb-6638a2356c45",
   "sheet": [
@@ -789,8 +789,8 @@
   "fp": "USB_A_Stack_8P_Pi4_USB2",
   "x": 174.7,
   "y": 121.73,
-  "rot": 0.0,
-  "side": "B",
+  "rot": 0,
+  "side": "F",
   "lib_dir": "../lib/pi4_common.pretty",
   "path": "/2350c06e-13bf-4abd-b052-efce2eef0308",
   "sheet": [
