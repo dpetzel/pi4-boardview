@@ -1,0 +1,42 @@
+{
+ "project": "pi4_rev_1.4",
+ "instance_path": "/6d69ca03-e277-4282-bf57-fd7e2ad6ae58/a1b2c3d4-0000-4000-8000-000000000014",
+ "sheet": [
+  "Board only",
+  "board_only.kicad_sch"
+ ],
+ "parts": [
+  {
+   "ref": "Y9002",
+   "lib_id": "Device:Crystal_GND24",
+   "value": "25MHz",
+   "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+   "at": [
+    182.88,
+    40.64
+   ],
+   "fields": {
+    "Part": "AEL25.00",
+    "Ref Source": "Assigned",
+    "Evidence": "Marking read from board photo (and 20762.1 close-up): AEL25.00 1421.",
+    "Notes": "Board side: top, below the VL805. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known."
+   }
+  },
+  {
+   "ref": "Y9003",
+   "lib_id": "Device:Crystal_GND24",
+   "value": "25MHz",
+   "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+   "at": [
+    210.82,
+    40.64
+   ],
+   "fields": {
+    "Part": "AEL25.00",
+    "Ref Source": "Assigned",
+    "Evidence": "Marking read from board photo (and 20762.1 close-up): AEL25.00 1421.",
+    "Notes": "Board side: bottom, under the RAM / VL805 area, above TP5. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known."
+   }
+  }
+ ]
+}

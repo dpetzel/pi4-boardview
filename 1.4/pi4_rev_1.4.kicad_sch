@@ -33060,6 +33060,17 @@
 				)
 			)
 		)
+		(property "Notes" "Measured on 20762.1 (powered): RUN 3.3 V, GLOBAL_EN 4.94 V. Shorting RUN to GND holds the SoC in reset."
+			(at 416.56 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1e4f187a-8555-46a9-87d5-a941033a1923")
 		)

@@ -3,8 +3,1993 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "5baf3604-e7c0-49e7-97fc-3b319dc00aca")
-	(paper "A4")
+	(paper "A3")
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Crystal_GND24"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y"
+				(at 3.175 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Crystal_GND24"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Four pin crystal, GND on pins 2 and 4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+				(at 0 -12.7 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+				(at 0 -15.24 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "quartz ceramic resonator oscillator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Crystal*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -1.27) (xy -2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.143 2.54)
+					(end 1.143 -2.54)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 0 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -1.27) (xy 2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(hide yes)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "pi4_common:BCM2711"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BCM2711"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "pi4_common:BCM2711_Outline_15x15mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "SoC. No published ballout, so no pins."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BCM2711_1_1"
+				(rectangle
+					(start -20.32 20.32)
+					(end 20.32 -20.32)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "pi4_common:VL805-Q6"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VL805-Q6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "pi4_common:QFN-68-1EP_8x8mm_P0.4mm_EP6.2x6.2mm_VL805"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "USB 3.0 host controller, QFN-68 8x8 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VL805-Q6_1_1"
+				(rectangle
+					(start -25.4 50.8)
+					(end 25.4 -50.8)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 27.94 27.94 180)
+					(length 2.54)
+					(name "SSTX3+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 25.4 180)
+					(length 2.54)
+					(name "SSTX3-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 25.4 0)
+					(length 2.54)
+					(name "VCCA10SSRX34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 22.86 180)
+					(length 2.54)
+					(name "SSRX3+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 20.32 180)
+					(length 2.54)
+					(name "SSRX3-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 15.24 0)
+					(length 2.54)
+					(name "VCCA33SS34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -5.08 180)
+					(length 2.54)
+					(name "USB2D3+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -7.62 180)
+					(length 2.54)
+					(name "USB2D3-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 48.26 0)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 17.78 180)
+					(length 2.54)
+					(name "SSTX4+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 15.24 180)
+					(length 2.54)
+					(name "SSTX4-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 22.86 0)
+					(length 2.54)
+					(name "VCCA10SSRX34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 12.7 180)
+					(length 2.54)
+					(name "SSRX4+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 10.16 180)
+					(length 2.54)
+					(name "SSRX4-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 12.7 0)
+					(length 2.54)
+					(name "VCCA33SS34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -10.16 180)
+					(length 2.54)
+					(name "USB2D4+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -12.7 180)
+					(length 2.54)
+					(name "USB2D4-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -22.86 0)
+					(length 2.54)
+					(name "SMI#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -15.24 0)
+					(length 2.54)
+					(name "PEXRST#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -17.78 0)
+					(length 2.54)
+					(name "PEXWAKE#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -7.62 0)
+					(length 2.54)
+					(name "PEXCLK+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -10.16 0)
+					(length 2.54)
+					(name "PEXCLK-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 33.02 0)
+					(length 2.54)
+					(name "VCCA33PEX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 2.54 0)
+					(length 2.54)
+					(name "PEXTX0+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 0 0)
+					(length 2.54)
+					(name "PEXTX0-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -38.1 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -2.54 0)
+					(length 2.54)
+					(name "PEXRX0+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -5.08 0)
+					(length 2.54)
+					(name "PEXRX0-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 45.72 0)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -12.7 0)
+					(length 2.54)
+					(name "PEXCREQ#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -20.32 0)
+					(length 2.54)
+					(name "PONRST#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 38.1 0)
+					(length 2.54)
+					(name "VSUS33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -48.26 180)
+					(length 2.54)
+					(name "SPISO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -40.64 180)
+					(length 2.54)
+					(name "SPICS#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -43.18 180)
+					(length 2.54)
+					(name "SPISCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -45.72 180)
+					(length 2.54)
+					(name "SPISI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -35.56 180)
+					(length 2.54)
+					(name "USBHOC4#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -33.02 180)
+					(length 2.54)
+					(name "USBHPE4#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -30.48 180)
+					(length 2.54)
+					(name "USBHOC3#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -27.94 180)
+					(length 2.54)
+					(name "USBHPE3#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -25.4 180)
+					(length 2.54)
+					(name "USBHOC2#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -22.86 180)
+					(length 2.54)
+					(name "USBHPE2#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -20.32 180)
+					(length 2.54)
+					(name "USBHOC1#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -17.78 180)
+					(length 2.54)
+					(name "USBHPE1#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 43.18 0)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 35.56 0)
+					(length 2.54)
+					(name "VSUS33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -27.94 0)
+					(length 2.54)
+					(name "SSXI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -30.48 0)
+					(length 2.54)
+					(name "SSXO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 10.16 0)
+					(length 2.54)
+					(name "VCCA33SSM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -33.02 0)
+					(length 2.54)
+					(name "SSREXT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 -35.56 0)
+					(length 2.54)
+					(name "TESTEN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 48.26 180)
+					(length 2.54)
+					(name "SSTX1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 45.72 180)
+					(length 2.54)
+					(name "SSTX1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "53"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 30.48 0)
+					(length 2.54)
+					(name "VCCA10SSRX12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "54"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 43.18 180)
+					(length 2.54)
+					(name "SSRX1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "55"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 40.64 180)
+					(length 2.54)
+					(name "SSRX1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "56"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 20.32 0)
+					(length 2.54)
+					(name "VCCA33SS12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "57"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 5.08 180)
+					(length 2.54)
+					(name "USB2D1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "58"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 2.54 180)
+					(length 2.54)
+					(name "USB2D1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "59"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 40.64 0)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "60"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 38.1 180)
+					(length 2.54)
+					(name "SSTX2+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "61"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 35.56 180)
+					(length 2.54)
+					(name "SSTX2-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "62"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 27.94 0)
+					(length 2.54)
+					(name "VCCA10SSRX12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "63"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 33.02 180)
+					(length 2.54)
+					(name "SSRX2+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "64"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 30.48 180)
+					(length 2.54)
+					(name "SSRX2-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "65"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 17.78 0)
+					(length 2.54)
+					(name "VCCA33SS12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "66"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 0 180)
+					(length 2.54)
+					(name "USB2D2+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "67"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -2.54 180)
+					(length 2.54)
+					(name "USB2D2-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "68"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 7.62 0)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "69"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1885,12 +3870,19 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "pi4_common:Molex_104031-0811" (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (property "Reference" "J" (at 0 15.24 0) (effects (font (size 1.27 1.27)))) (property "Value" "Molex_104031-0811" (at 0 -19.05 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_Card:microSD_HC_Molex_104031-0811" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Molex_104031-0811_0_1" (rectangle (start -7.62 13.97) (end 7.62 -13.97) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Molex_104031-0811_1_1" (pin passive line (at -10.16 11.43 0) (length 2.54) (name "DAT2" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 8.89 0) (length 2.54) (name "DAT3/CD" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 6.35 0) (length 2.54) (name "CMD" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 3.81 0) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 1.27 0) (length 2.54) (name "CLK" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -1.27 0) (length 2.54) (name "VSS" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -3.81 0) (length 2.54) (name "DAT0" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -6.35 0) (length 2.54) (name "DAT1" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -8.89 0) (length 2.54) (name "DET" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -11.43 0) (length 2.54) (name "DET" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -16.51 90) (length 2.54) (name "SH" (effects (font (size 1.27 1.27)))) (number "SH" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
 	)
 	(junction
 		(at 73.66 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a510431-6130-47c9-978a-1ead1f13c0f8")
+	)
+	(junction
+		(at 109.22 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d62c14a-0fa4-4c23-b07a-554378ecd73e")
 	)
 	(junction
 		(at 130.81 77.47)
@@ -1903,6 +3895,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2f400e5f-318c-4ade-8688-3dce9a7e962f")
+	)
+	(junction
+		(at 40.64 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3bb3e315-230b-4f0b-9735-c59a134916f0")
 	)
 	(junction
 		(at 58.42 158.75)
@@ -1966,7 +3964,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 74.93) (xy 36.83 74.93)
+			(xy 48.26 74.93) (xy 40.64 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1983,6 +3981,16 @@
 			(type default)
 		)
 		(uuid "0f906e02-f892-44e3-b3e4-7e87014f3fdd")
+	)
+	(wire
+		(pts
+			(xy 104.14 48.26) (xy 109.22 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b3038b1-a310-42b2-a037-3ca49cb2825c")
 	)
 	(wire
 		(pts
@@ -2006,6 +4014,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 48.26) (xy 109.22 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21eb571d-1308-4ea8-a172-56a7392ac1b7")
+	)
+	(wire
+		(pts
 			(xy 115.57 74.93) (xy 120.65 74.93)
 		)
 		(stroke
@@ -2023,6 +4041,46 @@
 			(type default)
 		)
 		(uuid "2acd497c-8aa3-42fe-b68b-a58ecd3c8aee")
+	)
+	(wire
+		(pts
+			(xy 115.57 86.36) (xy 125.73 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c4f9885-1b73-43b7-924f-d1198b26bd1f")
+	)
+	(wire
+		(pts
+			(xy 100.33 45.72) (xy 109.22 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ee34efa-2ab8-45aa-9bee-6482b6bf5aa3")
+	)
+	(wire
+		(pts
+			(xy 40.64 74.93) (xy 36.83 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f56b185-f6df-43d1-bc34-2d264e7d761d")
+	)
+	(wire
+		(pts
+			(xy 64.77 67.31) (xy 40.64 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "341b6faf-23fa-4eec-9bac-82604e8e7c6e")
 	)
 	(wire
 		(pts
@@ -2146,6 +4204,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 45.72) (xy 109.22 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e1165e5-7795-4068-be5d-eb8366c98b9b")
+	)
+	(wire
+		(pts
 			(xy 58.42 78.74) (xy 58.42 74.93)
 		)
 		(stroke
@@ -2176,6 +4244,26 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 53.34) (xy 100.33 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a8ebc93-2ee3-409a-9aa0-58155e037a41")
+	)
+	(wire
+		(pts
+			(xy 40.64 67.31) (xy 40.64 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a531b4ed-0b30-43ea-941e-ee7cb267ec35")
+	)
+	(wire
+		(pts
 			(xy 49.53 107.95) (xy 49.53 111.76)
 		)
 		(stroke
@@ -2203,6 +4291,16 @@
 			(type default)
 		)
 		(uuid "ae7f847e-d832-4f1f-b497-78687a96efbd")
+	)
+	(wire
+		(pts
+			(xy 83.82 77.47) (xy 88.9 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2b78bdf-6df3-42e1-855e-efa8bf1a2c0e")
 	)
 	(wire
 		(pts
@@ -2433,6 +4531,16 @@
 			(type default)
 		)
 		(uuid "f528d2e4-ae96-4077-87a5-93c42e83c123")
+	)
+	(wire
+		(pts
+			(xy 104.14 53.34) (xy 104.14 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f676cf5d-6350-43f2-8bdd-001f4e37c698")
 	)
 	(wire
 		(pts
@@ -2895,6 +5003,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 83.82 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4bd6beae-1ba8-432e-a315-ec973ececa4e")
+		(property "Reference" "#PWR012"
+			(at 83.82 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 83.82 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 83.82 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "934aa0e3-38a1-4479-9537-a86c690d95d7")
+		)
+		(instances
+			(project "pi4_rev_1.5"
+				(path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDREF")
 		(at 73.66 114.3 0)
 		(unit 1)
@@ -3191,6 +5377,84 @@
 			(project "pi4_rev_1.5"
 				(path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 109.22 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5a7fd8a5-e677-48b0-aab1-ceb6429b74dd")
+		(property "Reference" "#PWR010"
+			(at 109.22 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 109.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "848e1795-6b9e-4ef9-8520-1134eff5814b")
+		)
+		(instances
+			(project "pi4_rev_1.5"
+				(path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca"
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -4118,6 +6382,965 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 125.73 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0d31395-7fa8-4aa6-b4a3-f9f0c3d620b4")
+		(property "Reference" "#PWR011"
+			(at 125.73 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 125.73 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 125.73 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0de058a0-fee5-4756-9ccd-cac6ea37160b")
+		)
+		(instances
+			(project "pi4_rev_1.5"
+				(path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "pi4_common:Molex_104031-0811")
+		(at 190.5 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5584388a-2706-4a24-bd0e-ea478f104f9c")
+		(property "Reference" "J9001"
+			(at 190.5 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Molex_104031-0811"
+			(at 190.5 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Card:microSD_HC_Molex_104031-0811"
+			(at 190.5 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ref Source" "Assigned"
+			(at 190.5 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Evidence" "Not on the reduced schematic. Molex 104031-0811 from rpi.dpetzel.info parts list; pad positions match board photo. Pin names are the microSD standard; no nets until traced."
+			(at 190.5 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68a8d3dc-cedb-4909-a7a5-b64ee751b6c4")
+		)
+		(pin "2"
+			(uuid "13eedbcc-99af-4168-980f-ebb33ddea6e5")
+		)
+		(pin "3"
+			(uuid "5637049d-47c7-4fbb-99da-ed0381d518e7")
+		)
+		(pin "4"
+			(uuid "294fc4ec-1a41-4a79-9e21-a5e22930e161")
+		)
+		(pin "5"
+			(uuid "8c6a2e0d-1519-4273-8797-ced4cf02cde1")
+		)
+		(pin "6"
+			(uuid "522c84cf-aac2-4801-88e6-2a101aee278c")
+		)
+		(pin "7"
+			(uuid "fa0bb805-2adc-4072-a01e-5bd1dd31f423")
+		)
+		(pin "8"
+			(uuid "4db1a1e5-d862-4b44-b707-1fc94df58afc")
+		)
+		(pin "9"
+			(uuid "b7b2c0c5-e1f5-4251-9fbf-2cd32b6be554")
+		)
+		(pin "10"
+			(uuid "99738f45-7bc0-49bb-99c2-1b0c5cf1edf3")
+		)
+		(pin "SH"
+			(uuid "ba9b1eac-f3d5-4210-9add-4ca7e71c2d46")
+		)
+		(instances
+			(project "pi4_rev_1.5"
+				(path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca"
+					(reference "J9001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 180.34 62.23) (xy 175.26 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b9b706d-7d30-4445-b4c1-18b637894605")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 175.26 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6b0d6d15-1521-4d3b-b2dc-d13c8c30da53")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 62.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 180.34 49.53) (xy 175.26 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d230a67c-8c90-4a8b-ac9b-3d01e3f010ec")
+	)
+	(global_label "SD_DAT2"
+		(shape passive)
+		(at 175.26 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c4b5ee38-c063-4b7b-92a7-baf0890c749f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 49.53 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 180.34 52.07) (xy 175.26 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d98ceddc-e278-44f6-b541-63134bfd2277")
+	)
+	(global_label "SD_DAT3"
+		(shape passive)
+		(at 175.26 52.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "19fd299c-7289-42c0-8a41-06ab724550b9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 52.07 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 180.34 54.61) (xy 175.26 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7448f1e3-8c5c-4bdc-8da2-023c49e32794")
+	)
+	(global_label "SD_CMD"
+		(shape passive)
+		(at 175.26 54.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f5d9ecec-7fdd-44a5-a3b4-c5a2b8a0a746")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 54.61 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 180.34 57.15) (xy 175.26 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f86e0a2e-2085-4014-8cba-8a99246f5c73")
+	)
+	(global_label "SD_VDD"
+		(shape passive)
+		(at 175.26 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "37143351-ce5a-4b6c-b5c7-a48ff5d13fc0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 57.15 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 180.34 59.69) (xy 175.26 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a64a1f37-2117-482f-9970-f58459342c47")
+	)
+	(global_label "SD_CLK"
+		(shape passive)
+		(at 175.26 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a9521fbc-3925-44fe-a704-d48ce901123f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 180.34 64.77) (xy 175.26 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0a0814f-abc6-4e8e-b388-f2750d511175")
+	)
+	(global_label "SD_DAT0"
+		(shape passive)
+		(at 175.26 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4a55e902-4060-4cb2-ba90-bc8e274ab536")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 64.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 180.34 67.31) (xy 175.26 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e311f2b3-c9af-4611-b508-f929067c7243")
+	)
+	(global_label "SD_DAT1"
+		(shape passive)
+		(at 175.26 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "15d5de02-d80f-47da-93d5-8883cabb9904")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 67.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 180.34 69.85) (xy 175.26 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cfd20bc-16ce-4866-816e-46fde6a5ea5a")
+	)
+	(global_label "SD_SW_DETECT"
+		(shape passive)
+		(at 175.26 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "873d4bc7-60c0-4237-98bb-f70175a81ee7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 69.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 180.34 72.39) (xy 175.26 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe425387-7c7c-4dc9-bcaf-46b81d73cb78")
+	)
+	(global_label "SD_SW_DETECT"
+		(shape passive)
+		(at 175.26 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eefe76cf-29af-4045-9510-4b8c480463bc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 72.39 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 215.9 38.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "82422baa-6e58-43ec-a096-1fe724b0ac86")
+		(property "Reference" "TP1" (at 218.44 35.56 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 218.44 40.64 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 215.9 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 215.9 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 215.9 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 215.9 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 5.45 V powered, 5.47 V OS idle, 2k to GND (rpi.dpetzel.info)." (at 215.9 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "66f6a987-bed6-4604-afb9-42dba79a3d69"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP1") (unit 1))))
+	)
+	(wire (pts (xy 215.9 38.1) (xy 215.9 43.18)) (stroke (width 0) (type default)) (uuid "256e0f83-b22e-4cec-9524-9be86469c90f"))
+	(global_label "+5V" (shape passive) (at 215.9 43.18 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "9ac45597-522e-4ea4-b0ff-1fe0d8f1cc96"))
+	(symbol (lib_id "Connector:TestPoint") (at 238.76 38.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c7b27514-3417-45f4-940a-ca814f2c446c")
+		(property "Reference" "TP2" (at 241.3 35.56 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 241.3 40.64 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 238.76 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 238.76 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 238.76 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 238.76 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 5.44 V powered, 5.47 V OS idle, 2k to GND (rpi.dpetzel.info)." (at 238.76 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "0919b98c-c32d-425d-9ec2-5e2bb8386392"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP2") (unit 1))))
+	)
+	(wire (pts (xy 238.76 38.1) (xy 238.76 43.18)) (stroke (width 0) (type default)) (uuid "8d7ddd64-5ce3-43e6-ac72-5b205565beb2"))
+	(global_label "+5V" (shape passive) (at 238.76 43.18 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "50047576-0184-4c15-aea8-e0d19347d8f6"))
+	(symbol (lib_id "Connector:TestPoint") (at 261.62 38.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a0cc0c1d-74fa-44b8-8eac-386ab6520553")
+		(property "Reference" "TP3" (at 264.16 35.56 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 264.16 40.64 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 261.62 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 261.62 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 261.62 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 261.62 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 5.44 V powered, 5.47 V OS idle, 2k to GND (rpi.dpetzel.info)." (at 261.62 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "f25186ff-a7d9-4a0e-9c2e-d5b557c83b9d"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP3") (unit 1))))
+	)
+	(wire (pts (xy 261.62 38.1) (xy 261.62 43.18)) (stroke (width 0) (type default)) (uuid "5b8d3cb3-d344-4652-a968-2f1816b132b1"))
+	(global_label "+5V" (shape passive) (at 261.62 43.18 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e07aea3f-de0c-45aa-a406-f4ef684ba885"))
+	(symbol (lib_id "Connector:TestPoint") (at 284.48 38.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "90288d22-6c69-4161-9bbd-b1a8cd0b6fc5")
+		(property "Reference" "TP4" (at 287.02 35.56 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 287.02 40.64 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 284.48 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 284.48 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 284.48 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 284.48 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 0 V powered, 3.32 V OS idle, 75k to GND (rpi.dpetzel.info). 3V3_AUD is switched on by firmware, so 0 V until the OS boots." (at 284.48 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "83d586d0-7ec9-49fa-a161-039bf3b6d14e"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP4") (unit 1))))
+	)
+	(wire (pts (xy 284.48 38.1) (xy 284.48 43.18)) (stroke (width 0) (type default)) (uuid "ca7eddcb-f9f1-4458-9658-6e8abd20d138"))
+	(global_label "3V3_AUD" (shape passive) (at 284.48 43.18 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "3c12c0ec-d17f-4c67-a3e4-31a25ccc139c"))
+	(symbol (lib_id "Connector:TestPoint") (at 307.34 38.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8d7b2c39-acbe-468e-9c60-8751d341af38")
+		(property "Reference" "TP5" (at 309.88 35.56 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 309.88 40.64 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 307.34 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 307.34 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 307.34 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Position same as rev 1.4, checked on the rev 1.5 photo. Net not traced." (at 307.34 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 3.32 V powered, 3.32 V OS idle, 3.4k to GND (rpi.dpetzel.info)." (at 307.34 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "d4cd9ec7-567d-41a1-a251-e0e0f27c9e9c"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP5") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 330.2 38.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d4682ff4-cef6-48cd-91a5-975b5c86cc22")
+		(property "Reference" "TP6" (at 332.74 35.56 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 332.74 40.64 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 330.2 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 330.2 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 330.2 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Position same as rev 1.4, checked on the rev 1.5 photo. Net not traced." (at 330.2 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 0 V powered, 0 V OS idle, OL to GND (rpi.dpetzel.info)." (at 330.2 38.1 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "c8b76f77-12f8-4887-b318-52ff4d85f425"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP6") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 215.9 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fe39ca6f-7208-44a6-a063-eab3fa69e8b7")
+		(property "Reference" "TP7" (at 218.44 55.88 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 218.44 60.96 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 215.9 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 215.9 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 215.9 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 215.9 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 0 V powered, 0 V OS idle, 0.2 R to GND (rpi.dpetzel.info)." (at 215.9 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "a27ac08f-6b0b-4d31-aa62-27372ad26e8c"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP7") (unit 1))))
+	)
+	(wire (pts (xy 215.9 58.42) (xy 215.9 63.5)) (stroke (width 0) (type default)) (uuid "193dd9f7-4d8c-4214-b797-f71638ca124f"))
+	(global_label "GND" (shape passive) (at 215.9 63.5 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e7c11044-0ff9-41f2-86e9-cf16c314d3dc"))
+	(symbol (lib_id "Connector:TestPoint") (at 238.76 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5b72a5b2-4144-4449-bd0f-0aa51bf51c17")
+		(property "Reference" "TP8" (at 241.3 55.88 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 241.3 60.96 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 238.76 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 238.76 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 238.76 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 238.76 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 0 V powered, 0 V OS idle, 0.2 R to GND (rpi.dpetzel.info)." (at 238.76 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "2ab8f5b9-079a-4af1-9b62-5fb3c98f3254"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP8") (unit 1))))
+	)
+	(wire (pts (xy 238.76 58.42) (xy 238.76 63.5)) (stroke (width 0) (type default)) (uuid "ced311fc-8876-4fe2-99dc-8b379f1f7f3b"))
+	(global_label "GND" (shape passive) (at 238.76 63.5 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f8e4f619-60f6-4dd9-80b2-82fcdee1e24f"))
+	(symbol (lib_id "Connector:TestPoint") (at 261.62 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bc503aeb-c2a2-46ce-a191-cd58f00a9f0a")
+		(property "Reference" "TP9" (at 264.16 55.88 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 264.16 60.96 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 261.62 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 261.62 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 261.62 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 261.62 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 0 V powered, 0 V OS idle, 0.2 R to GND (rpi.dpetzel.info)." (at 261.62 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "fc3acd26-ebf0-4d80-929d-871372a629f1"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP9") (unit 1))))
+	)
+	(wire (pts (xy 261.62 58.42) (xy 261.62 63.5)) (stroke (width 0) (type default)) (uuid "7b846468-b680-43d8-978a-44bd814a1455"))
+	(global_label "GND" (shape passive) (at 261.62 63.5 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c2987b60-dd79-4be6-add4-c46384a4f116"))
+	(symbol (lib_id "Connector:TestPoint") (at 284.48 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "02879854-d82a-4b51-aa49-02e2edc9db58")
+		(property "Reference" "TP10" (at 287.02 55.88 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 287.02 60.96 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 284.48 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 284.48 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 284.48 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Position same as rev 1.4, checked on the rev 1.5 photo. Net not traced." (at 284.48 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 0 V powered, 0 V OS idle, OL to GND (rpi.dpetzel.info)." (at 284.48 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "51614065-bfae-4147-a9a4-4d30483e6bb0"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP10") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 307.34 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "757a48e1-1a7e-42bd-8846-cc5f710f0ab5")
+		(property "Reference" "TP11" (at 309.88 55.88 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 309.88 60.96 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 307.34 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 307.34 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 307.34 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 307.34 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 3.32 V powered, 3.32 V OS idle, 1.6k to GND (rpi.dpetzel.info)." (at 307.34 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "394979d6-a30a-4a03-b12f-2dc2ec1875c5"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP11") (unit 1))))
+	)
+	(wire (pts (xy 307.34 58.42) (xy 307.34 63.5)) (stroke (width 0) (type default)) (uuid "dfa43134-e7e5-4ba7-b7f8-d58899b92252"))
+	(global_label "+3.3V" (shape passive) (at 307.34 63.5 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a1a66bfb-e27c-4f47-9a49-bb0c70fa5ce8"))
+	(symbol (lib_id "Connector:TestPoint") (at 330.2 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "595f8ec7-e656-48de-b67d-c57274d92acd")
+		(property "Reference" "TP12" (at 332.74 55.88 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 332.74 60.96 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 330.2 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 330.2 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 330.2 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 330.2 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 0 V powered, 0 V OS idle, 0.2 R to GND (rpi.dpetzel.info)." (at 330.2 58.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "7acd34ad-0f98-4300-95b9-304c97ecb316"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP12") (unit 1))))
+	)
+	(wire (pts (xy 330.2 58.42) (xy 330.2 63.5)) (stroke (width 0) (type default)) (uuid "0bf74c5f-15df-4425-bd60-b6cdc435461a"))
+	(global_label "GND" (shape passive) (at 330.2 63.5 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6a4b47c3-2dcf-402d-8be9-db2e2d16d375"))
+	(symbol (lib_id "Connector:TestPoint") (at 215.9 78.74 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fe7c1c36-8c26-489a-bd5c-1304895d6783")
+		(property "Reference" "TP13" (at 218.44 76.2 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 218.44 81.28 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 215.9 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 215.9 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 215.9 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 215.9 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 1.80 V powered, 1.80 V OS idle, 8.6k to GND (rpi.dpetzel.info)." (at 215.9 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "bf307a6d-aaa4-41e9-b106-e3294500aae5"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP13") (unit 1))))
+	)
+	(wire (pts (xy 215.9 78.74) (xy 215.9 83.82)) (stroke (width 0) (type default)) (uuid "274469dc-cae4-4d43-814e-63af6aae7309"))
+	(global_label "1V8" (shape passive) (at 215.9 83.82 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0ff06414-b4e5-43ff-afd8-ed398a7a851c"))
+	(symbol (lib_id "Connector:TestPoint") (at 238.76 78.74 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "991450a0-8bfb-4d31-849d-f0b7724059b5")
+		(property "Reference" "TP14" (at 241.3 76.2 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 241.3 81.28 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 238.76 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 238.76 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 238.76 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 238.76 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 1.10 V powered, 1.10 V OS idle, 90 R to GND (rpi.dpetzel.info)." (at 238.76 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "3ddf27d4-9daa-451c-9283-8b67d4344e67"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP14") (unit 1))))
+	)
+	(wire (pts (xy 238.76 78.74) (xy 238.76 83.82)) (stroke (width 0) (type default)) (uuid "45d4198d-b3b0-4c4e-9adc-a60fa47e6f87"))
+	(global_label "1V1_DDR" (shape passive) (at 238.76 83.82 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "873d4cbb-41e2-450a-8f6a-2863da52d64a"))
+	(symbol (lib_id "Connector:TestPoint") (at 261.62 78.74 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "58dce703-719c-4f8b-9f66-8f9d91b1aa42")
+		(property "Reference" "TP15" (at 264.16 76.2 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 264.16 81.28 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 261.62 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 261.62 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 261.62 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 261.62 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 1.00 V powered, 0.87 V OS idle, 44.4 R to GND (rpi.dpetzel.info)." (at 261.62 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "36dabbf3-73fc-4cac-8d7d-92b49e549c89"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP15") (unit 1))))
+	)
+	(wire (pts (xy 261.62 78.74) (xy 261.62 83.82)) (stroke (width 0) (type default)) (uuid "d42d5ab9-dfca-4756-ada9-57ba7df0b9e1"))
+	(global_label "VDD_CORE" (shape passive) (at 261.62 83.82 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ff4b5fde-d2cf-4371-843c-fc70dc0336a4"))
+	(symbol (lib_id "Connector:TestPoint") (at 284.48 78.74 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9a433966-6c20-4a51-a971-848b5d39e626")
+		(property "Reference" "TP17" (at 287.02 76.2 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 287.02 81.28 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 284.48 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 284.48 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 284.48 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 284.48 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 0 V powered, 0 V OS idle, 0.2 R to GND (rpi.dpetzel.info)." (at 284.48 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "50442517-a799-45d2-8ed9-29d9ade834d4"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP17") (unit 1))))
+	)
+	(wire (pts (xy 284.48 78.74) (xy 284.48 83.82)) (stroke (width 0) (type default)) (uuid "0338dae9-1e25-41a5-8543-e349de949825"))
+	(global_label "GND" (shape passive) (at 284.48 83.82 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "47fbd661-0c63-45e7-81e0-dd37f843de5c"))
+	(symbol (lib_id "Connector:TestPoint") (at 307.34 78.74 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "06069ab6-c09d-4038-88a2-5239614b9eb6")
+		(property "Reference" "TP22" (at 309.88 76.2 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 309.88 81.28 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 307.34 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 307.34 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 307.34 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 307.34 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 0 V powered, 0 V OS idle, 1.8k to GND (rpi.dpetzel.info)." (at 307.34 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "51342fd9-ab89-4cf5-a95d-8d37bce95419"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP22") (unit 1))))
+	)
+	(wire (pts (xy 307.34 78.74) (xy 307.34 83.82)) (stroke (width 0) (type default)) (uuid "429db9e1-879c-4981-85d4-d680788c909f"))
+	(global_label "AUDIO_L" (shape passive) (at 307.34 83.82 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "83056909-422b-4e12-93ef-6482842c44d0"))
+	(symbol (lib_id "Connector:TestPoint") (at 330.2 78.74 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2c34fd29-ef61-492d-9bbe-316ac84251c9")
+		(property "Reference" "TP23" (at 332.74 76.2 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 332.74 81.28 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 330.2 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 330.2 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 330.2 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 330.2 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 0 V powered, 0 V OS idle, 1.8k to GND (rpi.dpetzel.info)." (at 330.2 78.74 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "2412957e-9f68-47ce-8db9-e623734c6576"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP23") (unit 1))))
+	)
+	(wire (pts (xy 330.2 78.74) (xy 330.2 83.82)) (stroke (width 0) (type default)) (uuid "7c05df32-6b0a-4574-91d4-3cfdbcad369b"))
+	(global_label "AUDIO_R" (shape passive) (at 330.2 83.82 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d0151fee-7ae6-4edd-83d0-ad2fd6fd4f2f"))
+	(symbol (lib_id "Connector:TestPoint") (at 215.9 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "37954670-b75f-4fb0-9608-84d1ed979b43")
+		(property "Reference" "TP24" (at 218.44 96.52 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 218.44 101.6 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 215.9 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 215.9 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 215.9 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 215.9 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 0.52 V powered, 0.52 V OS idle, 75 R to GND (rpi.dpetzel.info)." (at 215.9 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "71f8d7a5-0104-45e8-9f21-53686e33e691"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP24") (unit 1))))
+	)
+	(wire (pts (xy 215.9 99.06) (xy 215.9 104.14)) (stroke (width 0) (type default)) (uuid "4630586a-7885-489b-9f56-4ec711a37498"))
+	(global_label "VDAC_COMP" (shape passive) (at 215.9 104.14 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "fa296833-3e3c-4413-b7c2-8f4e4a970fe9"))
+	(symbol (lib_id "Connector:TestPoint") (at 238.76 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "72c5b8e2-c26d-4b5d-b207-248a80771c21")
+		(property "Reference" "TP26" (at 241.3 96.52 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 241.3 101.6 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 238.76 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 238.76 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 238.76 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Position same as rev 1.4, checked on the rev 1.5 photo. Net not traced." (at 238.76 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 3.32 V powered, 3.33 V OS idle, OL to GND (rpi.dpetzel.info)." (at 238.76 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "c6fea488-9482-48cc-87a8-ca1420b6fd1f"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP26") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 261.62 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c34b90b8-663a-4dca-bbe1-e1d6e82022f8")
+		(property "Reference" "TP27" (at 264.16 96.52 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 264.16 101.6 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 261.62 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 261.62 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 261.62 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Position same as rev 1.4, checked on the rev 1.5 photo. Net not traced." (at 261.62 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 3.32 V powered, 3.33 V OS idle, OL to GND (rpi.dpetzel.info)." (at 261.62 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "5c05862a-e89d-4355-9196-16fbdd64c286"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP27") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 284.48 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "caeacd76-2f84-435b-aa37-2ba86b6ba580")
+		(property "Reference" "TP34" (at 287.02 96.52 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "R2MM" (at 287.02 101.6 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm" (at 284.48 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 284.48 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 284.48 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo." (at 284.48 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Rev 1.5 reference: 1.03 V powered, 1.03 V OS idle, 53 R to GND (rpi.dpetzel.info)." (at 284.48 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "952c5d94-bd3c-41b9-a315-c4f0cbbe248a"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "TP34") (unit 1))))
+	)
+	(wire (pts (xy 284.48 99.06) (xy 284.48 104.14)) (stroke (width 0) (type default)) (uuid "e96ac51a-909c-403d-b22c-407fe7b30502"))
+	(global_label "1V03" (shape passive) (at 284.48 104.14 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4a122b29-e9be-457e-8d48-7270a21915b2"))
+	(symbol (lib_id "Connector_Generic:Conn_01x03") (at 307.34 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "566cbbbf-bd9e-4bb5-b74b-4df0dc3fc43d")
+		(property "Reference" "J2" (at 309.88 96.52 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "RUN, GLOBAL_EN HEADER" (at 309.88 101.6 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" (at 307.34 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 307.34 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Silkscreen" (at 307.34 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Pads and silk (J2, RUN, GLOBAL_EN) on the rev 1.5 photo at the rev 1.4 position. Pin nets as rev 1.4 / reduced schematic (pin 1 square pad)." (at 307.34 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Unpopulated 3-hole header. Shorting RUN to GND holds the SoC in reset." (at 307.34 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "8ff79827-c3f5-4d44-a7b8-093b7c519997"))
+		(pin "2" (uuid "353de068-a417-47f1-8061-3f4ce9aa154a"))
+		(pin "3" (uuid "6188049c-ba64-47d5-b2f4-d7506754f448"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "J2") (unit 1))))
+	)
+	(wire (pts (xy 302.26 96.52) (xy 297.18 96.52)) (stroke (width 0) (type default)) (uuid "5202381b-9057-46be-9d46-0b46b7607018"))
+	(global_label "GLOBAL_EN" (shape passive) (at 297.18 96.52 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "2d00ac1b-3703-45f2-978f-2915a74bd4ad"))
+	(wire (pts (xy 302.26 99.06) (xy 297.18 99.06)) (stroke (width 0) (type default)) (uuid "401afa74-0869-4bfb-b26e-461747b47ade"))
+	(global_label "GND" (shape passive) (at 297.18 99.06 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "47ce06a0-67a1-4872-8f07-00213aadde94"))
+	(wire (pts (xy 302.26 101.6) (xy 297.18 101.6)) (stroke (width 0) (type default)) (uuid "eb2d109c-a0c6-4e78-8303-988b0ef859d4"))
+	(global_label "RUN_PG2" (shape passive) (at 297.18 101.6 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "dd3b8b68-47f2-42b6-b95c-9c3bdbcfd8ff"))
+	(symbol (lib_id "Device:Crystal_GND24") (at 330.2 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c1ce58a3-0e42-4215-a30c-91e64c1da734")
+		(property "Reference" "Y9001" (at 332.74 96.52 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "54MHz" (at 332.74 101.6 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm" (at 330.2 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 330.2 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Part" "AEL54.000" (at 330.2 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Assigned" (at 330.2 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Crystal can at the rev 1.4 position on the rev 1.5 bottom photo. 54 MHz from the rev 1.4 marking (AEL54.000)." (at 330.2 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Board side: bottom. SoC reference clock. Pads 2/4 (one diagonal) GND, 1/3 crystal (measured on a rev 1.4 board: 1.1 V DC on 1 and 3 powered)." (at 330.2 99.06 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "26ca374d-82fc-417f-ade9-bcb7cc430b1e"))
+		(pin "2" (uuid "638fcd49-484e-4566-bf51-f59bc556c6d0"))
+		(pin "3" (uuid "6599d605-a4ad-49bc-8b5b-9807919ae080"))
+		(pin "4" (uuid "5bf92ce4-89ef-4f3b-bd86-efd75da9d18c"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "Y9001") (unit 1))))
+	)
+	(wire (pts (xy 330.2 104.14) (xy 330.2 109.22)) (stroke (width 0) (type default)) (uuid "f55b0b15-5838-4f5e-9db1-a9d42109c542"))
+	(global_label "GND" (shape passive) (at 330.2 109.22 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ef375c85-abda-4cc5-8e77-cba49b11d717"))
+	(wire (pts (xy 330.2 104.14) (xy 330.2 109.22)) (stroke (width 0) (type default)) (uuid "fdc8140b-f4a3-43b9-80c8-8c79f4293021"))
+	(global_label "GND" (shape passive) (at 330.2 109.22 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "10d0b467-5c46-4138-8bd5-3f14c86f13f5"))
+	(symbol (lib_id "Device:Crystal_GND24") (at 215.9 119.38 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e7300130-2328-4fec-bd63-882ca0ee2cd1")
+		(property "Reference" "Y9002" (at 218.44 116.84 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "25MHz" (at 218.44 121.92 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm" (at 215.9 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 215.9 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Part" "AEL25.00" (at 215.9 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Assigned" (at 215.9 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Marking read on the rev 1.5 top photo: AEL25.00 5021." (at 215.9 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Board side: top, below the VL805. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known." (at 215.9 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "3caaca28-9a0f-4d70-ada4-24862ad88af1"))
+		(pin "2" (uuid "eb9c9dd4-09f5-4087-973b-1e619a0618f6"))
+		(pin "3" (uuid "ec261358-95a5-46b7-9b10-4f8f52c7a1f9"))
+		(pin "4" (uuid "69433143-e17e-4e83-9772-a6938e485e06"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "Y9002") (unit 1))))
+	)
+	(symbol (lib_id "Device:Crystal_GND24") (at 238.76 119.38 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "00b8bb75-0d4f-4958-9325-97872e91bbc0")
+		(property "Reference" "Y9003" (at 241.3 116.84 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "25MHz" (at 241.3 121.92 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm" (at 238.76 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 238.76 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Part" "AEL25.00" (at 238.76 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Assigned" (at 238.76 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Marking read on the rev 1.5 bottom photo: AEL25.00 5021." (at 238.76 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Board side: bottom, under the RAM / VL805 area, above TP5. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known." (at 238.76 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "217823cf-81c2-492f-9078-7ed40fe82eb3"))
+		(pin "2" (uuid "e027ded3-27c7-4f30-a554-12824087ae18"))
+		(pin "3" (uuid "784bbd1e-203f-446a-9f14-9f0337f8102f"))
+		(pin "4" (uuid "8bcc3064-0b65-4d10-b8c3-e1c2b0adf733"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "Y9003") (unit 1))))
+	)
+	(symbol (lib_id "pi4_common:BCM2711") (at 261.62 119.38 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "dfbf85d9-9a30-4855-90ee-0dbd9c8b70d2")
+		(property "Reference" "U9001" (at 264.16 116.84 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BCM2711" (at 264.16 121.92 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "pi4_common:BCM2711_Outline_15x15mm" (at 261.62 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 261.62 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Assigned" (at 261.62 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Lid text on the rev 1.5 photo reads BROADCOM 2711ZPKFSB06C0T TA2317 07D-81 B3. Ballout not public, so no pins." (at 261.62 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "U9001") (unit 1))))
+	)
+	(symbol (lib_id "pi4_common:VL805-Q6") (at 375.92 152.4 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "df652093-6a41-4b8c-ad00-0fa68bc2db7d")
+		(property "Reference" "U9004" (at 378.46 149.86 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "VL805-Q6" (at 378.46 154.94 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "pi4_common:QFN-68-1EP_8x8mm_P0.4mm_EP6.2x6.2mm_VL805" (at 375.92 152.4 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 375.92 152.4 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Assigned" (at 375.92 152.4 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "VLI logo and VL805 package on the rev 1.5 photo at the rev 1.4 position; pin 1 as rev 1.4 (triangle mark at the same corner). Connections not traced." (at 375.92 152.4 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "df1e3b15-5e26-4e66-8bbf-d6e695256cec"))
+		(pin "2" (uuid "afa7b316-7cd6-4c8d-ad64-4293e7ba2a6a"))
+		(pin "3" (uuid "cce49121-2cfe-4f38-8c81-ad72229a27e3"))
+		(pin "4" (uuid "2dd90155-a003-4b98-b20f-bd437f9a9265"))
+		(pin "5" (uuid "db9f666c-2c7d-4457-915f-e9cf7fc17b95"))
+		(pin "6" (uuid "af5ccce9-4641-4d63-8d76-cf8eacb62bfa"))
+		(pin "7" (uuid "4816cea5-d85b-4728-af1d-cca72274349d"))
+		(pin "8" (uuid "75208be8-ecf0-4d2e-adee-7d603df96849"))
+		(pin "9" (uuid "2f858c25-eff3-4edd-a976-19806892d85f"))
+		(pin "10" (uuid "fdb737b2-1c25-4c89-8f42-74b2eb6a444b"))
+		(pin "11" (uuid "827ab19f-00a3-4219-a4fa-a0b6a8ba86ca"))
+		(pin "12" (uuid "618bb7a6-b5d2-461c-9a88-39edbb1ddd4c"))
+		(pin "13" (uuid "e83ae192-8f56-4304-a9f3-b889ed9874e5"))
+		(pin "14" (uuid "5a2acd47-6c85-4aef-a030-a45598fa05c0"))
+		(pin "15" (uuid "6c1757b2-a772-4237-869b-1ce9f94c3bb5"))
+		(pin "16" (uuid "c162ea66-838a-4e99-80bc-1f49e932dd42"))
+		(pin "17" (uuid "c6b7a270-b0a3-480b-a629-4aec50d4b858"))
+		(pin "18" (uuid "5ecee1c7-92d7-4cab-8c55-85a562bc1315"))
+		(pin "19" (uuid "1e95fe8c-2107-4f70-8a39-e7a02f195b2c"))
+		(pin "20" (uuid "6f81c5f4-6668-4402-b734-bf668c1ef1b5"))
+		(pin "21" (uuid "7892e2df-58bd-4f28-bec2-e012ac33acab"))
+		(pin "22" (uuid "ccc7218c-b0d2-4a18-8175-6319a2ce10be"))
+		(pin "23" (uuid "a3658c66-269d-4ac1-aae8-3debb4361a1f"))
+		(pin "24" (uuid "20982318-8412-463a-a2da-cd45f39450c2"))
+		(pin "25" (uuid "3ad47de0-76f9-444e-9226-20a6bd9eb2b4"))
+		(pin "26" (uuid "893430f9-8231-4e7f-bcbf-e3804a808882"))
+		(pin "27" (uuid "eb6fb4c6-ce4a-48de-b61a-b6f191145678"))
+		(pin "28" (uuid "f57e58ae-bb2b-4f7f-ae5f-19a9b603ee8d"))
+		(pin "29" (uuid "2d8881cd-e208-4030-918a-5c186d161509"))
+		(pin "30" (uuid "7e3e779b-6b48-4e39-b725-ff4cd16fb78a"))
+		(pin "31" (uuid "31980d0f-cc25-45fa-8335-f490c5272f5e"))
+		(pin "32" (uuid "e1b73c64-3a19-471b-9387-28dfb66a26c6"))
+		(pin "33" (uuid "a459eb06-fd5d-4866-acf5-29c87a7a4f9c"))
+		(pin "34" (uuid "80b68ca4-f374-46ed-8545-bdf4026ee621"))
+		(pin "35" (uuid "47508f3c-219d-4a43-88d0-1d6ec5b049b9"))
+		(pin "36" (uuid "4a223ddd-4d98-4ea8-98be-d0fab41f3583"))
+		(pin "37" (uuid "971143ea-bf2c-45f7-ba01-b94a006d6282"))
+		(pin "38" (uuid "1e52c965-5f24-409c-97bb-94f5f8df8464"))
+		(pin "39" (uuid "02c4302d-8e3c-4ac3-9b3f-8ee07b2301a6"))
+		(pin "40" (uuid "2cd80e49-3e50-4288-8f25-51a2fa5d8597"))
+		(pin "41" (uuid "388ccf9c-3b55-4eea-a974-179fd64d7892"))
+		(pin "42" (uuid "7279a749-3b86-4566-b548-6c976c797b42"))
+		(pin "43" (uuid "b8a320c8-8cb8-40bb-b47f-72c0b4339def"))
+		(pin "44" (uuid "ec1cda63-089f-4203-a564-c3f55ed315ae"))
+		(pin "45" (uuid "8c2e0484-8a40-48bb-82a1-6f86b4dc1fdd"))
+		(pin "46" (uuid "3654f171-6ddb-42ef-995b-4684580635fb"))
+		(pin "47" (uuid "6a70c1d2-c8de-4070-ab18-59c9155d8047"))
+		(pin "48" (uuid "673a80f6-3ab9-4860-a4b0-9c45b633ac22"))
+		(pin "49" (uuid "068608aa-a1c4-4e17-80b5-b0a9362f58f5"))
+		(pin "50" (uuid "549144ed-d266-46f1-b5b2-12aab7a8dc23"))
+		(pin "51" (uuid "9f3feb97-df4d-440a-a9d9-579acdb61aea"))
+		(pin "52" (uuid "65473027-4d8d-4992-aa7a-4430490d2876"))
+		(pin "53" (uuid "d139725d-fcd2-44fd-87d7-a6f600a612d7"))
+		(pin "54" (uuid "f396f6d3-f711-4e97-aa64-7f6d9970fa97"))
+		(pin "55" (uuid "87c846fd-46ad-4c8d-a8b1-44891e32f8f4"))
+		(pin "56" (uuid "8f3219dc-9e3e-4d2d-8e1b-0b5e869d9cc0"))
+		(pin "57" (uuid "99d550f0-1e57-49de-89c8-4f2033c76741"))
+		(pin "58" (uuid "59a22dc1-f2f5-446e-a0a4-d870d51e9e68"))
+		(pin "59" (uuid "7db96902-4d0b-4b28-b05e-cfce5b3d37fb"))
+		(pin "60" (uuid "040e1e73-6c3b-4c96-9410-704694fcab6e"))
+		(pin "61" (uuid "b0ac8080-9aeb-4f27-966f-3b13d3228131"))
+		(pin "62" (uuid "abe19bac-80b8-4758-b701-b81effaaa22f"))
+		(pin "63" (uuid "afd51bb1-7ede-4012-aef0-7d952a7a1a02"))
+		(pin "64" (uuid "d90d86ef-1f8a-4191-a0fd-afe20862852c"))
+		(pin "65" (uuid "0339c6a9-6648-437e-ae48-8c41c672a76c"))
+		(pin "66" (uuid "537bf480-86a9-48b1-a873-4ad5db9fe615"))
+		(pin "67" (uuid "97b834ed-7781-4a13-9f09-214b98c10544"))
+		(pin "68" (uuid "afe8d291-1b0a-4166-a8db-a58a584fa25b"))
+		(pin "69" (uuid "9bf7dee4-18e2-4c5c-940d-a3ee37207b31"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "U9004") (unit 1))))
+	)
+	(symbol (lib_id "Device:R") (at 307.34 119.38 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f45e85cd-c769-4b53-ad82-efcf8cb59865")
+		(property "Reference" "R9001" (at 309.88 116.84 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "10" (at 309.88 121.92 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric" (at 307.34 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 307.34 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Assigned" (at 307.34 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "0201 above the small WLCSP power switch at the SoC top-left corner, on the rev 1.5 photo (rpi.dpetzel.info components ID 51)." (at 307.34 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "10R per rpi.dpetzel.info, which notes boards reportedly boot with it bridged. Feeds the FPF1320 power switch (ID 50, not entered: pinout not verified)." (at 307.34 119.38 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "89245d38-8feb-4db7-942a-460133e51d73"))
+		(pin "2" (uuid "d00305aa-0344-45fd-ba73-4603d4e9802a"))
+		(instances (project "pi4_rev_1.5" (path "/5baf3604-e7c0-49e7-97fc-3b319dc00aca" (reference "R9001") (unit 1))))
 	)
 	(sheet_instances
 		(path "/"

@@ -1,0 +1,51 @@
+[
+ {
+  "ref": "Y9002",
+  "lib": "Crystal",
+  "fp": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+  "x": 161.46,
+  "y": 113.9,
+  "rot": 0,
+  "side": "F",
+  "ref_at": [
+   161.46,
+   117.1,
+   0
+  ],
+  "path": "/a1b2c3d4-0000-4000-8000-000000000014/b9195dc3-717b-4fb9-93c6-c0bb27690d8b",
+  "sheet": [
+   "Board only",
+   "board_only.kicad_sch"
+  ],
+  "value": "25MHz",
+  "fields": {
+   "Part": "AEL25.00",
+   "Ref Source": "Assigned",
+   "Evidence": "Marking read from board photo (and 20762.1 close-up): AEL25.00 1421.",
+   "Notes": "Board side: top, below the VL805. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "Y9003",
+  "lib": "Crystal",
+  "fp": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+  "x": 159.47,
+  "y": 98.66,
+  "rot": 0,
+  "side": "B",
+  "path": "/a1b2c3d4-0000-4000-8000-000000000014/328ad0f6-a9f5-4d93-a16c-426938439dc7",
+  "sheet": [
+   "Board only",
+   "board_only.kicad_sch"
+  ],
+  "value": "25MHz",
+  "fields": {
+   "Part": "AEL25.00",
+   "Ref Source": "Assigned",
+   "Evidence": "Marking read from board photo (and 20762.1 close-up): AEL25.00 1421.",
+   "Notes": "Board side: bottom, under the RAM / VL805 area, above TP5. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known."
+  },
+  "dnp": false
+ }
+]

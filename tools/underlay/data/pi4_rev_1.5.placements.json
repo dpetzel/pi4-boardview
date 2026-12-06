@@ -1,0 +1,641 @@
+[
+ {
+  "ref": "TP1",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 107.97,
+  "y": 127.24,
+  "rot": 180,
+  "side": "B",
+  "path": "/82422baa-6e58-43ec-a096-1fe724b0ac86",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 5.45 V powered, 5.47 V OS idle, 2k to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP2",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 155.18,
+  "y": 84.34,
+  "rot": 180,
+  "side": "B",
+  "path": "/c7b27514-3417-45f4-940a-ca814f2c446c",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 5.44 V powered, 5.47 V OS idle, 2k to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP3",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 164.11,
+  "y": 121.83,
+  "rot": 180,
+  "side": "B",
+  "path": "/a0cc0c1d-74fa-44b8-8eac-386ab6520553",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 5.44 V powered, 5.47 V OS idle, 2k to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP4",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 155.3,
+  "y": 111.99,
+  "rot": 180,
+  "side": "B",
+  "path": "/90288d22-6c69-4161-9bbd-b1a8cd0b6fc5",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 0 V powered, 3.32 V OS idle, 75k to GND (rpi.dpetzel.info). 3V3_AUD is switched on by firmware, so 0 V until the OS boots."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP5",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 150.69,
+  "y": 109.58,
+  "rot": 180,
+  "side": "B",
+  "path": "/8d7b2c39-acbe-468e-9c60-8751d341af38",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Position same as rev 1.4, checked on the rev 1.5 photo. Net not traced.",
+   "Notes": "Rev 1.5 reference: 3.32 V powered, 3.32 V OS idle, 3.4k to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP6",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 169.94,
+  "y": 123.3,
+  "rot": 180,
+  "side": "B",
+  "path": "/d4682ff4-cef6-48cd-91a5-975b5c86cc22",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Position same as rev 1.4, checked on the rev 1.5 photo. Net not traced.",
+   "Notes": "Rev 1.5 reference: 0 V powered, 0 V OS idle, OL to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP7",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 112.44,
+  "y": 129.09,
+  "rot": 180,
+  "side": "B",
+  "path": "/fe39ca6f-7208-44a6-a063-eab3fa69e8b7",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 0 V powered, 0 V OS idle, 0.2 R to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP8",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 125.43,
+  "y": 117.99,
+  "rot": 180,
+  "side": "B",
+  "path": "/5b72a5b2-4144-4449-bd0f-0aa51bf51c17",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 0 V powered, 0 V OS idle, 0.2 R to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP9",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 151.83,
+  "y": 123.96,
+  "rot": 180,
+  "side": "B",
+  "path": "/bc503aeb-c2a2-46ce-a191-cd58f00a9f0a",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 0 V powered, 0 V OS idle, 0.2 R to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP10",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 169.87,
+  "y": 120.87,
+  "rot": 180,
+  "side": "B",
+  "path": "/02879854-d82a-4b51-aa49-02e2edc9db58",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Position same as rev 1.4, checked on the rev 1.5 photo. Net not traced.",
+   "Notes": "Rev 1.5 reference: 0 V powered, 0 V OS idle, OL to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP11",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 104.89,
+  "y": 115.59,
+  "rot": 180,
+  "side": "B",
+  "path": "/757a48e1-1a7e-42bd-8846-cc5f710f0ab5",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 3.32 V powered, 3.32 V OS idle, 1.6k to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP12",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 110.0,
+  "y": 129.04,
+  "rot": 180,
+  "side": "B",
+  "path": "/595f8ec7-e656-48de-b67d-c57274d92acd",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 0 V powered, 0 V OS idle, 0.2 R to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP13",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 119.38,
+  "y": 120.0,
+  "rot": 180,
+  "side": "B",
+  "path": "/fe7c1c36-8c26-489a-bd5c-1304895d6783",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 1.80 V powered, 1.80 V OS idle, 8.6k to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP14",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 103.64,
+  "y": 122.04,
+  "rot": 180,
+  "side": "B",
+  "path": "/991450a0-8bfb-4d31-849d-f0b7724059b5",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 1.10 V powered, 1.10 V OS idle, 90 R to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP15",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 117.91,
+  "y": 111.2,
+  "rot": 180,
+  "side": "B",
+  "path": "/58dce703-719c-4f8b-9f66-8f9d91b1aa42",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 1.00 V powered, 0.87 V OS idle, 44.4 R to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP17",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 169.94,
+  "y": 118.28,
+  "rot": 180,
+  "side": "B",
+  "path": "/9a433966-6c20-4a51-a971-848b5d39e626",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 0 V powered, 0 V OS idle, 0.2 R to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP22",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 164.06,
+  "y": 118.97,
+  "rot": 180,
+  "side": "B",
+  "path": "/06069ab6-c09d-4038-88a2-5239614b9eb6",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 0 V powered, 0 V OS idle, 1.8k to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP23",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 163.56,
+  "y": 116.3,
+  "rot": 180,
+  "side": "B",
+  "path": "/2c34fd29-ef61-492d-9bbe-316ac84251c9",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 0 V powered, 0 V OS idle, 1.8k to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP24",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 161.62,
+  "y": 114.97,
+  "rot": 180,
+  "side": "B",
+  "path": "/37954670-b75f-4fb0-9608-84d1ed979b43",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 0.52 V powered, 0.52 V OS idle, 75 R to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP26",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 181.79,
+  "y": 86.96,
+  "rot": 180,
+  "side": "B",
+  "path": "/72c5b8e2-c26d-4b5d-b207-248a80771c21",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Position same as rev 1.4, checked on the rev 1.5 photo. Net not traced.",
+   "Notes": "Rev 1.5 reference: 3.32 V powered, 3.33 V OS idle, OL to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP27",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 181.75,
+  "y": 83.53,
+  "rot": 180,
+  "side": "B",
+  "path": "/c34b90b8-663a-4dca-bbe1-e1d6e82022f8",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Position same as rev 1.4, checked on the rev 1.5 photo. Net not traced.",
+   "Notes": "Rev 1.5 reference: 3.32 V powered, 3.33 V OS idle, OL to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "TP34",
+  "lib": "TestPoint",
+  "fp": "TestPoint_Pad_D2.0mm",
+  "x": 166.06,
+  "y": 108.88,
+  "rot": 180,
+  "side": "B",
+  "path": "/caeacd76-2f84-435b-aa37-2ba86b6ba580",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "R2MM",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Net name from the official Pi 4 reduced schematic; rev 1.5 reference voltage matches that rail. Position same as rev 1.4, checked on the rev 1.5 photo.",
+   "Notes": "Rev 1.5 reference: 1.03 V powered, 1.03 V OS idle, 53 R to GND (rpi.dpetzel.info)."
+  },
+  "dnp": false,
+  "exclude_from_bom": false
+ },
+ {
+  "ref": "J2",
+  "lib": "Connector_PinHeader_2.54mm",
+  "fp": "PinHeader_1x03_P2.54mm_Vertical",
+  "x": 114.49,
+  "y": 110.49,
+  "rot": -90,
+  "side": "F",
+  "dnp": false,
+  "path": "/566cbbbf-bd9e-4bb5-b74b-4df0dc3fc43d",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "RUN, GLOBAL_EN HEADER",
+  "fields": {
+   "Ref Source": "Silkscreen",
+   "Evidence": "Pads and silk (J2, RUN, GLOBAL_EN) on the rev 1.5 photo at the rev 1.4 position. Pin nets as rev 1.4 / reduced schematic (pin 1 square pad).",
+   "Notes": "Unpopulated 3-hole header. Shorting RUN to GND holds the SoC in reset."
+  }
+ },
+ {
+  "ref": "Y9001",
+  "lib": "Crystal",
+  "fp": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+  "x": 119.38,
+  "y": 95.51,
+  "rot": -90,
+  "side": "B",
+  "path": "/c1ce58a3-0e42-4215-a30c-91e64c1da734",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "54MHz",
+  "fields": {
+   "Part": "AEL54.000",
+   "Ref Source": "Assigned",
+   "Evidence": "Crystal can at the rev 1.4 position on the rev 1.5 bottom photo. 54 MHz from the rev 1.4 marking (AEL54.000).",
+   "Notes": "Board side: bottom. SoC reference clock. Pads 2/4 (one diagonal) GND, 1/3 crystal (measured on a rev 1.4 board: 1.1 V DC on 1 and 3 powered)."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "Y9002",
+  "lib": "Crystal",
+  "fp": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+  "x": 161.46,
+  "y": 113.9,
+  "rot": 0,
+  "side": "F",
+  "path": "/e7300130-2328-4fec-bd63-882ca0ee2cd1",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "25MHz",
+  "fields": {
+   "Part": "AEL25.00",
+   "Ref Source": "Assigned",
+   "Evidence": "Marking read on the rev 1.5 top photo: AEL25.00 5021.",
+   "Notes": "Board side: top, below the VL805. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known."
+  },
+  "dnp": false,
+  "ref_at": [
+   161.46,
+   116.3,
+   0
+  ]
+ },
+ {
+  "ref": "Y9003",
+  "lib": "Crystal",
+  "fp": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+  "x": 159.47,
+  "y": 98.66,
+  "rot": 0,
+  "side": "B",
+  "path": "/00b8bb75-0d4f-4958-9325-97872e91bbc0",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "25MHz",
+  "fields": {
+   "Part": "AEL25.00",
+   "Ref Source": "Assigned",
+   "Evidence": "Marking read on the rev 1.5 bottom photo: AEL25.00 5021.",
+   "Notes": "Board side: bottom, under the RAM / VL805 area, above TP5. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "U9001",
+  "lib": "pi4_common",
+  "fp": "BCM2711_Outline_15x15mm",
+  "lib_dir": "../lib/pi4_common.pretty",
+  "x": 129.14,
+  "y": 98.38,
+  "rot": 0,
+  "side": "F",
+  "path": "/dfbf85d9-9a30-4855-90ee-0dbd9c8b70d2",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "BCM2711",
+  "fields": {
+   "Ref Source": "Assigned",
+   "Evidence": "Lid text on the rev 1.5 photo reads BROADCOM 2711ZPKFSB06C0T TA2317 07D-81 B3. Ballout not public, so no pins."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "U9004",
+  "lib": "pi4_common",
+  "fp": "QFN-68-1EP_8x8mm_P0.4mm_EP6.2x6.2mm_VL805",
+  "lib_dir": "../lib/pi4_common.pretty",
+  "x": 159.46,
+  "y": 106.93,
+  "rot": -90,
+  "side": "F",
+  "path": "/df652093-6a41-4b8c-ad00-0fa68bc2db7d",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "VL805-Q6",
+  "fields": {
+   "Ref Source": "Assigned",
+   "Evidence": "VLI logo and VL805 package on the rev 1.5 photo at the rev 1.4 position; pin 1 as rev 1.4 (triangle mark at the same corner). Connections not traced."
+  },
+  "dnp": false
+ },
+ {
+  "ref": "R9001",
+  "lib": "Resistor_SMD",
+  "fp": "R_0201_0603Metric",
+  "x": 122.07,
+  "y": 88.45,
+  "rot": 0,
+  "side": "F",
+  "path": "/f45e85cd-c769-4b53-ad82-efcf8cb59865",
+  "sheet": [
+   "pi4_rev_1.5",
+   "pi4_rev_1.5.kicad_sch"
+  ],
+  "value": "10",
+  "fields": {
+   "Ref Source": "Assigned",
+   "Evidence": "0201 above the small WLCSP power switch at the SoC top-left corner, on the rev 1.5 photo (rpi.dpetzel.info components ID 51).",
+   "Notes": "10R per rpi.dpetzel.info, which notes boards reportedly boot with it bridged. Feeds the FPF1320 power switch (ID 50, not entered: pinout not verified)."
+  },
+  "dnp": false
+ }
+]

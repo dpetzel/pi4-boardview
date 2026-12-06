@@ -20,7 +20,7 @@ real boards), published as interactive boardviews for repair work. Each board re
 | Revision | Viewer | Downloads (always the latest build) | Status |
 |---|---|---|---|
 | 1.4 | [pi4-boardview/1.4/](https://dpetzel.github.io/pi4-boardview/1.4/) | [HTML](https://dpetzel.github.io/pi4-boardview/1.4/pi4_rev_1.4-boardview.html) · [.brd](https://dpetzel.github.io/pi4-boardview/1.4/pi4_rev_1.4.brd) | In progress |
-| 1.5 | [pi4-boardview/1.5/](https://dpetzel.github.io/pi4-boardview/1.5/) | [HTML](https://dpetzel.github.io/pi4-boardview/1.5/pi4_rev_1.5-boardview.html) · [.brd](https://dpetzel.github.io/pi4-boardview/1.5/pi4_rev_1.5.brd) | Started: DA9090 PMIC, C13, test points |
+| 1.5 | [pi4-boardview/1.5/](https://dpetzel.github.io/pi4-boardview/1.5/) | [HTML](https://dpetzel.github.io/pi4-boardview/1.5/pi4_rev_1.5-boardview.html) · [.brd](https://dpetzel.github.io/pi4-boardview/1.5/pi4_rev_1.5.brd) | Started: DA9090 PMIC, C13, test points (linked, rail nets), J2, crystals, BCM2711, VL805 |
 
 The HTML viewer is self-contained and works offline; the `.brd` is for
 [OpenBoardView](https://github.com/OpenBoardView/OpenBoardView). To find a board's revision, run `grep Revision /proc/cpuinfo` on it:
@@ -32,7 +32,8 @@ the last digit of the code is the revision (`c03114` = rev 1.4, `c03115` = rev 1
 |---|---|
 | `1.4/`, `1.5/` | One KiCad project per board revision (`pi4_rev_<rev>.kicad_pcb`, `.kicad_pro`, `.kicad_sch`). Top and bottom photos are embedded in each board as reference images (Eco1.User = top, Eco2.User = bottom) |
 | `1.4/*.kicad_sch`, `1.4/pi4_rev_1.4.kicad_sym` | Rev 1.4 schematic (root sheet plus `board_only` and `top_ics` sub-sheets) and its symbols |
-| `1.5/pi4_rev_1.5.kicad_sch` | Rev 1.5 schematic (so far the DA9090 PMIC and C13) |
+| `1.5/pi4_rev_1.5.kicad_sch` | Rev 1.5 schematic: DA9090 PMIC, C13, test points with rail nets, J2, 54/25 MHz crystals, BCM2711, VL805 |
+| `tools/underlay/` | Scripts that add symbols (`sch_add.py`), place their footprints (`place.py`) and copy schematic nets to pads (`sync_nets.py`); `data/*.placements.json` holds the board positions |
 | `lib/pi4_common.pretty/`, `lib/pi4_common.kicad_sym` | Footprints and symbols shared by all revisions (`${KIPRJMOD}/../lib` in each revision's lib tables), including both PMICs: MxL7704 (rev 1.4 and earlier) and DA9090 (rev 1.5) |
 | `boardview.toml` | Boardview settings: title, landing-page intro, repo link, disclaimer |
 | `.github/workflows/boardview.yml` | CI: builds the boardviews with [kicad-boardview](https://github.com/dpetzel/kicad-boardview) and deploys them to Pages |

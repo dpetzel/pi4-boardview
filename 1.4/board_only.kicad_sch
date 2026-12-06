@@ -1145,7 +1145,7 @@
 				)
 			)
 		)
-		(property "Notes" "No silkscreen designator. 0201 by the FPF1320."
+		(property "Notes" "No silkscreen designator. 0201 by the FPF1320. Measured on 20762.1: 3.3 V on both ends when powered; about 20R in circuit."
 			(at 45.72 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -1650,7 +1650,7 @@
 				)
 			)
 		)
-		(property "Notes" "Board side: bottom. No silkscreen designator. Ground pads sit on one diagonal."
+		(property "Notes" "Board side: bottom. No silkscreen designator. Ground pads sit on one diagonal. Measured on 20762.1 (powered, no boot): pads 1 and 3 at 1.1 V DC, pads 2 and 4 at 0 V (GND)."
 			(at 111.76 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -2536,5 +2536,345 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 127.00 120.65) (xy 121.92 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b95a5d4-21cb-4b50-a583-fa1ffa8d474b")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 121.92 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8e99563c-cef1-4617-a498-84038f316c23")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 120.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127.00 107.95) (xy 121.92 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5df874ed-8205-4bc4-93b7-ae563a94a452")
+	)
+	(global_label "SD_DAT2"
+		(shape passive)
+		(at 121.92 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f0278baa-2a1f-45f0-bf6a-446057578e80")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 107.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127.00 110.49) (xy 121.92 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6f98fda-fea7-4f1d-9d30-0701e4b98d0f")
+	)
+	(global_label "SD_DAT3"
+		(shape passive)
+		(at 121.92 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d478d211-4c2b-47b9-aa21-f04c732d7394")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127.00 113.03) (xy 121.92 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4e606e2-6474-4d40-8704-737740a4d93f")
+	)
+	(global_label "SD_CMD"
+		(shape passive)
+		(at 121.92 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "17e67cf4-a667-417d-8742-46dfbb0613fd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127.00 115.57) (xy 121.92 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7e650c4-e424-4334-b6f0-a2bd796f0261")
+	)
+	(global_label "SD_VDD"
+		(shape passive)
+		(at 121.92 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "486ae674-2e7f-4ba2-a147-cc19a925db1f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 115.57 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127.00 118.11) (xy 121.92 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f5a1eb0-711a-4ddd-84e2-a0c130fed925")
+	)
+	(global_label "SD_CLK"
+		(shape passive)
+		(at 121.92 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7e2e2637-9416-4d11-84d4-bd00091989a0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 118.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127.00 123.19) (xy 121.92 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a7c3430-7414-4fbd-845b-61b51fde06a9")
+	)
+	(global_label "SD_DAT0"
+		(shape passive)
+		(at 121.92 123.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "920bab95-590e-4c8c-ab20-1ffa789d8543")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 123.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127.00 125.73) (xy 121.92 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a8709d4-8b3c-475e-b75f-4cfa8298ef02")
+	)
+	(global_label "SD_DAT1"
+		(shape passive)
+		(at 121.92 125.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "54f438e9-f6fc-492d-b14c-754de0e6036c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 125.73 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127.00 128.27) (xy 121.92 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fcfcc66-bf3a-4fc8-8704-f4537f966fbc")
+	)
+	(global_label "SD_SW_DETECT"
+		(shape passive)
+		(at 121.92 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e87979d1-528f-46c4-a69c-0e04980c5e50")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 128.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127.00 130.81) (xy 121.92 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79af0555-ddfe-47d4-8f5f-59cc786d9d58")
+	)
+	(global_label "SD_SW_DETECT"
+		(shape passive)
+		(at 121.92 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "957bc253-7ba5-47ad-bfc6-04506ef8c4c3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(symbol (lib_id "Device:Crystal_GND24") (at 182.88 40.64 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b9195dc3-717b-4fb9-93c6-c0bb27690d8b")
+		(property "Reference" "Y9002" (at 185.42 38.1 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "25MHz" (at 185.42 43.18 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm" (at 182.88 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 182.88 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Part" "AEL25.00" (at 182.88 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Assigned" (at 182.88 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Marking read from board photo (and 20762.1 close-up): AEL25.00 1421." (at 182.88 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Board side: top, below the VL805. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known." (at 182.88 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "66d51d11-183d-4ad6-b1a6-97938c843869"))
+		(pin "2" (uuid "28c9d4a2-4f01-48e9-a365-645336086cd1"))
+		(pin "3" (uuid "c745a6a4-e7de-4559-9eab-af0b0256a1cd"))
+		(pin "4" (uuid "69f9f3f1-2903-44da-928d-ae370ed214ca"))
+		(instances (project "pi4_rev_1.4" (path "/6d69ca03-e277-4282-bf57-fd7e2ad6ae58/a1b2c3d4-0000-4000-8000-000000000014" (reference "Y9002") (unit 1))))
+	)
+	(symbol (lib_id "Device:Crystal_GND24") (at 210.82 40.64 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "328ad0f6-a9f5-4d93-a16c-426938439dc7")
+		(property "Reference" "Y9003" (at 213.36 38.1 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "25MHz" (at 213.36 43.18 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm" (at 210.82 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 210.82 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Part" "AEL25.00" (at 210.82 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Ref Source" "Assigned" (at 210.82 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Evidence" "Marking read from board photo (and 20762.1 close-up): AEL25.00 1421." (at 210.82 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Notes" "Board side: bottom, under the RAM / VL805 area, above TP5. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known." (at 210.82 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "ce4584af-4964-49a0-a5af-04e6ae2dd9ef"))
+		(pin "2" (uuid "47da950d-a9af-43e3-a9bb-c1450d0ca89c"))
+		(pin "3" (uuid "6c6ec760-4c24-4eef-bf25-a024ca947e85"))
+		(pin "4" (uuid "683beda3-ac74-4bf1-8479-27daaa1139d2"))
+		(instances (project "pi4_rev_1.4" (path "/6d69ca03-e277-4282-bf57-fd7e2ad6ae58/a1b2c3d4-0000-4000-8000-000000000014" (reference "Y9003") (unit 1))))
 	)
 )
