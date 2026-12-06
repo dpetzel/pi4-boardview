@@ -1,0 +1,645 @@
+{
+ "project": "pi4_rev_1.2",
+ "instance_path": "/4fd455ff-4f67-409d-8da8-c145168efa7a",
+ "sheet": [
+  "pi4_rev_1.2",
+  "pi4_rev_1.2.kicad_sch"
+ ],
+ "origin": [
+  30.48,
+  30.48
+ ],
+ "cols": 10,
+ "step": [
+  22.86,
+  20.32
+ ],
+ "parts": [
+  {
+   "ref": "TP1",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "+5V"
+   }
+  },
+  {
+   "ref": "TP2",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "+5V"
+   }
+  },
+  {
+   "ref": "TP3",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "+5V"
+   }
+  },
+  {
+   "ref": "TP4",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1. 3V3_AUD is switched on by firmware, so 0 V until the OS boots."
+   },
+   "labels": {
+    "1": "3V3_AUD"
+   }
+  },
+  {
+   "ref": "TP5",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   }
+  },
+  {
+   "ref": "TP6",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   }
+  },
+  {
+   "ref": "TP7",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "GND"
+   }
+  },
+  {
+   "ref": "TP8",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "GND"
+   }
+  },
+  {
+   "ref": "TP9",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "GND"
+   }
+  },
+  {
+   "ref": "TP10",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   }
+  },
+  {
+   "ref": "TP11",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "+3.3V"
+   }
+  },
+  {
+   "ref": "TP12",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "GND"
+   }
+  },
+  {
+   "ref": "TP13",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "1V8"
+   }
+  },
+  {
+   "ref": "TP14",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "1V1_DDR"
+   }
+  },
+  {
+   "ref": "TP15",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "VDD_CORE"
+   }
+  },
+  {
+   "ref": "TP17",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). GND from the 0 R reading to ground.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "GND"
+   }
+  },
+  {
+   "ref": "TP18",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   }
+  },
+  {
+   "ref": "TP19",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   }
+  },
+  {
+   "ref": "TP20",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). GND from the 0 R reading to ground.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "GND"
+   }
+  },
+  {
+   "ref": "TP22",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "AUDIO_L"
+   }
+  },
+  {
+   "ref": "TP23",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "AUDIO_R"
+   }
+  },
+  {
+   "ref": "TP24",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "VDAC_COMP"
+   }
+  },
+  {
+   "ref": "TP26",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   }
+  },
+  {
+   "ref": "TP27",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   }
+  },
+  {
+   "ref": "TP34",
+   "lib_id": "Connector:TestPoint",
+   "value": "R2MM",
+   "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
+   },
+   "labels": {
+    "1": "1V03"
+   }
+  },
+  {
+   "ref": "J2",
+   "lib_id": "Connector_Generic:Conn_01x03",
+   "value": "RUN, GLOBAL_EN HEADER",
+   "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "Pads and silk (J2, RUN, GLOBAL_EN) at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Pin nets as rev 1.4 / reduced schematic (pin 1 square pad).",
+    "Notes": "Unpopulated 3-hole header. Shorting RUN to GND holds the SoC in reset."
+   },
+   "labels": {
+    "1": "GLOBAL_EN",
+    "2": "GND",
+    "3": "RUN_PG2"
+   }
+  },
+  {
+   "ref": "Y9001",
+   "lib_id": "Device:Crystal_GND24",
+   "value": "54MHz",
+   "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+   "fields": {
+    "Part": "AEL54.000",
+    "Ref Source": "Assigned",
+    "Evidence": "Crystal can at the rev 1.4 position on the bottom photo (20615.1, c03112, 4GB). 54 MHz from the rev 1.4 marking (AEL54.000).",
+    "Notes": "Board side: bottom. SoC reference clock. Pads 2/4 (one diagonal) GND, 1/3 crystal (measured on a rev 1.4 board)."
+   },
+   "labels": {
+    "2": "GND",
+    "4": "GND"
+   }
+  },
+  {
+   "ref": "Y9002",
+   "lib_id": "Device:Crystal_GND24",
+   "value": "25MHz",
+   "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+   "fields": {
+    "Part": "AEL25.00",
+    "Ref Source": "Assigned",
+    "Evidence": "Marking read on the top photo (20615.1): AEL25.00 4219.",
+    "Notes": "Board side: top, below the VL805. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known."
+   }
+  },
+  {
+   "ref": "Y9003",
+   "lib_id": "Device:Crystal_GND24",
+   "value": "25MHz",
+   "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+   "fields": {
+    "Part": "AEL25.00",
+    "Ref Source": "Assigned",
+    "Evidence": "Crystal can at the rev 1.4 position on the bottom photo (20615.1). Marking not legible; value as rev 1.4/1.5.",
+    "Notes": "Board side: bottom, under the RAM / VL805 area, above TP5. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known."
+   }
+  },
+  {
+   "ref": "U9001",
+   "lib_id": "pi4_common:BCM2711",
+   "value": "BCM2711",
+   "footprint": "pi4_common:BCM2711_Outline_15x15mm",
+   "at": [
+    279.4,
+    50.8
+   ],
+   "fields": {
+    "Ref Source": "Assigned",
+    "Evidence": "Lid text on the top photo reads BROADCOM 2711ZPKFSB06B0T TA1931 03Z-69 B3. Ballout not public, so no pins."
+   }
+  },
+  {
+   "ref": "U9004",
+   "lib_id": "pi4_common:VL805-Q6",
+   "value": "VL805-Q6",
+   "footprint": "pi4_common:QFN-68-1EP_8x8mm_P0.4mm_EP6.2x6.2mm_VL805",
+   "at": [
+    360.68,
+    81.28
+   ],
+   "fields": {
+    "Ref Source": "Assigned",
+    "Evidence": "QFN-68 at the VL805 position (marking not legible) on the top photo (20615.1); pads line up with rev 1.4. Connections not traced."
+   }
+  },
+  {
+   "ref": "U9003",
+   "lib_id": "pi4_common:BCM54213PE",
+   "value": "BCM54213PE",
+   "footprint": "pi4_common:QFN-36_6x6mm_P0.5mm_NoEP_BCM54213PE",
+   "at": [
+    434.34,
+    60.96
+   ],
+   "fields": {
+    "Ref Source": "Assigned",
+    "Evidence": "QFN-36 Ethernet PHY at the rev 1.4 position on the top photo (20615.1); pads line up. Marking not legible on this photo: part as rev 1.4 (BCM54213PE read there). Pinout not public, so pins are numbered only."
+   }
+  },
+  {
+   "ref": "U2",
+   "lib_id": "pi4_common:MxL7704",
+   "value": "MxL7704",
+   "footprint": "pi4_common:QFN-32-1EP_5x5mm_P0.5mm_EP3.8x3.8mm_MxL7704",
+   "at": [
+    508,
+    101.6
+   ],
+   "fields": {
+    "Ref Source": "Reduced",
+    "Evidence": "QFN-32 PMIC at the rev 1.4 position on the top photo (20615.1); marking not legible (glare). MxL7704 as on rev 1.1 and 1.4 (DA9090 only from rev 1.5)."
+   }
+  },
+  {
+   "ref": "U9002",
+   "lib_id": "pi4_common:LPDDR4_200FBGA_x32",
+   "value": "LPDDR4",
+   "footprint": "Package_BGA:BGA-200_10x14.5mm_Layout12x22_P0.8x0.65mm",
+   "at": [
+    40.64,
+    266.7
+   ],
+   "units": 3,
+   "unit_step": 48.26,
+   "fields": {
+    "Ref Source": "Assigned",
+    "Evidence": "200-ball LPDDR4 package at the rev 1.4 position on the top photo (20615.1); outline lines up. Marking not legible, so the exact part is unknown.",
+    "Notes": "Photographed board is c03112, 4GB. Symbol uses the JEDEC 200-ball dual-channel x32 ballout (pin map from rev 1.4 Micron MT53E2G32D4NQ)."
+   }
+  },
+  {
+   "ref": "J10",
+   "lib_id": "pi4_common:Pi4_RJ45_MagJack",
+   "value": "GIGABIT ETHERNET",
+   "footprint": "pi4_common:RJ45_MagJack_LPJG0926_Layout",
+   "at": [
+    190.5,
+    335.28
+   ],
+   "fields": {
+    "Ref Source": "Reduced",
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+   }
+  },
+  {
+   "ref": "J12",
+   "lib_id": "pi4_common:Conn_USB_A_Stack_18P",
+   "value": "Conn_USB_A_Stack_18P",
+   "footprint": "pi4_common:USB_A_Stack_18P_Pi4_USB3",
+   "at": [
+    210.82,
+    228.6
+   ],
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+   }
+  },
+  {
+   "ref": "J11",
+   "lib_id": "pi4_common:Conn_USB_A_Stack_8P",
+   "value": "Conn_USB_A_Stack_8P",
+   "footprint": "pi4_common:USB_A_Stack_8P_Pi4_USB2",
+   "at": [
+    243.84,
+    228.6
+   ],
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+   }
+  },
+  {
+   "ref": "J9001",
+   "lib_id": "pi4_common:Molex_104031-0811",
+   "value": "Molex_104031-0811",
+   "footprint": "Connector_Card:microSD_HC_Molex_104031-0811",
+   "at": [
+    281.94,
+    228.6
+   ],
+   "fields": {
+    "Ref Source": "Reduced",
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+   }
+  },
+  {
+   "ref": "J1",
+   "lib_id": "pi4_common:Pi4_USB-C_Power",
+   "value": "USB-C POWER IN",
+   "footprint": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+   "at": [
+    330.2,
+    228.6
+   ],
+   "fields": {
+    "Ref Source": "Reduced",
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+   }
+  },
+  {
+   "ref": "J6",
+   "lib_id": "pi4_common:Pi4_Micro_HDMI",
+   "value": "MICRO HDMI 0",
+   "footprint": "pi4_common:HDMI_Micro-D_Hybrid_10SMD_9TH_Pi4",
+   "at": [
+    381,
+    228.6
+   ],
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+   }
+  },
+  {
+   "ref": "J13",
+   "lib_id": "pi4_common:Pi4_Micro_HDMI",
+   "value": "MICRO HDMI 1",
+   "footprint": "pi4_common:HDMI_Micro-D_Hybrid_10SMD_9TH_Pi4",
+   "at": [
+    421.64,
+    228.6
+   ],
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+   }
+  },
+  {
+   "ref": "J3",
+   "lib_id": "pi4_common:Pi4_FFC_30P",
+   "value": "CAMERA",
+   "footprint": "pi4_common:FFC_2x15_P1.0mm_Dual_Row_Pi4",
+   "at": [
+    467.36,
+    228.6
+   ],
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+   }
+  },
+  {
+   "ref": "J4",
+   "lib_id": "pi4_common:Pi4_FFC_30P",
+   "value": "DISPLAY",
+   "footprint": "pi4_common:FFC_2x15_P1.0mm_Dual_Row_Pi4",
+   "at": [
+    518.16,
+    228.6
+   ],
+   "fields": {
+    "Ref Source": "Reduced",
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+   }
+  },
+  {
+   "ref": "J7",
+   "lib_id": "pi4_common:Pi4_AV_Jack",
+   "value": "A/V JACK",
+   "footprint": "pi4_common:Jack_AV_MTCONN_5TH_Pi4",
+   "at": [
+    330.2,
+    309.88
+   ],
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+   }
+  },
+  {
+   "ref": "J8",
+   "lib_id": "Connector_Generic:Conn_02x20_Odd_Even",
+   "value": "GPIO EXPANSION",
+   "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical",
+   "at": [
+    558.8,
+    228.6
+   ],
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+   }
+  },
+  {
+   "ref": "J14",
+   "lib_id": "Connector_Generic:Conn_02x02_Odd_Even",
+   "value": "PoE HEADER",
+   "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical",
+   "at": [
+    381,
+    309.88
+   ],
+   "fields": {
+    "Ref Source": "Silkscreen",
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+   }
+  }
+ ]
+}
