@@ -191,7 +191,7 @@
 				)
 			)
 		)
-		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -367,7 +367,7 @@
 				)
 			)
 		)
-		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -693,7 +693,7 @@
 				)
 			)
 		)
-		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1005,7 +1005,7 @@
 				)
 			)
 		)
-		(property "Evidence" "QFN-68 at the VL805 position (marking not legible) on the top photo (20615.1); pads line up with rev 1.4. Connections not traced."
+		(property "Evidence" "QFN-68 at the VL805 position (marking not legible) on the top photo; pads line up with rev 1.4. Connections not traced."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1636,7 +1636,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Marking read on the top photo (20615.1): AEL25.00 4219."
+		(property "Evidence" "Marking read on the top photo: AEL25.00 4219."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1838,7 +1838,7 @@
 				)
 			)
 		)
-		(property "Evidence" "200-ball LPDDR4 package at the rev 1.4 position on the top photo (20615.1); outline lines up. Marking not legible, so the exact part is unknown."
+		(property "Evidence" "200-ball LPDDR4 package at the rev 1.4 position on the top photo; outline lines up. Marking not legible, so the exact part is unknown."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3678,7 +3678,7 @@
 				)
 			)
 		)
-		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4285,7 +4285,7 @@
 				)
 			)
 		)
-		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4589,7 +4589,7 @@
 				)
 			)
 		)
-		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4898,7 +4898,7 @@
 				)
 			)
 		)
-		(property "Evidence" "QFN-36 Ethernet PHY at the rev 1.4 position on the top photo (20615.1); pads line up. Marking not legible on this photo: part as rev 1.4 (BCM54213PE read there). Pinout not public, so pins are numbered only."
+		(property "Evidence" "QFN-36 Ethernet PHY at the rev 1.4 position on the top photo; pads line up. Marking not legible on this photo: part as rev 1.4 (BCM54213PE read there). Pinout not public, so pins are numbered only."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5287,7 +5287,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Pads and silk (J2, RUN, GLOBAL_EN) at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Pin nets as rev 1.4 / reduced schematic (pin 1 square pad)."
+		(property "Evidence" "Pads and silk (J2, RUN, GLOBAL_EN) at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Pin nets as rev 1.4 / reduced schematic (pin 1 square pad)."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5552,7 +5552,7 @@
 				)
 			)
 		)
-		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5777,7 +5777,7 @@
 				)
 			)
 		)
-		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6193,7 +6193,7 @@
 				)
 			)
 		)
-		(property "Evidence" "QFN-32 PMIC at the rev 1.4 position on the top photo (20615.1); marking not legible (glare). MxL7704 as on rev 1.1 and 1.4 (DA9090 only from rev 1.5)."
+		(property "Evidence" "QFN-32 PMIC at the rev 1.4 position on the top photo; marking not legible (glare). MxL7704 as on rev 1.1 and 1.4 (DA9090 only from rev 1.5)."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6552,7 +6552,7 @@
 				)
 			)
 		)
-		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7014,7 +7014,7 @@
 				)
 			)
 		)
-		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7297,7 +7297,7 @@
 				)
 			)
 		)
-		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7626,7 +7626,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Crystal can at the rev 1.4 position on the bottom photo (20615.1). Marking not legible; value as rev 1.4/1.5."
+		(property "Evidence" "Crystal can at the rev 1.4 position on the bottom photo. Marking not legible; value as rev 1.4/1.5."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7825,7 +7825,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB)."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB)."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7967,7 +7967,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8109,7 +8109,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8251,7 +8251,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8393,7 +8393,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB)."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB)."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8535,7 +8535,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). GND from the 0 R reading to ground."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). GND from the 0 R reading to ground."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8677,7 +8677,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8819,7 +8819,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8961,7 +8961,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9103,7 +9103,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB)."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB)."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9245,7 +9245,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9387,7 +9387,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB)."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB)."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9529,7 +9529,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -9671,7 +9671,7 @@
 				)
 			)
 		)
-		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+		(property "Evidence" "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10177,7 +10177,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB)."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB)."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10319,7 +10319,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB)."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB)."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10461,7 +10461,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10603,7 +10603,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10745,7 +10745,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10887,7 +10887,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11029,7 +11029,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11171,7 +11171,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11333,7 +11333,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Crystal can at the rev 1.4 position on the bottom photo (20615.1, c03112, 4GB). 54 MHz from the rev 1.4 marking (AEL54.000)."
+		(property "Evidence" "Crystal can at the rev 1.4 position on the bottom photo (c03112, 4GB). 54 MHz from the rev 1.4 marking (AEL54.000)."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11532,7 +11532,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB)."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB)."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11674,7 +11674,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11816,7 +11816,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). GND from the 0 R reading to ground."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). GND from the 0 R reading to ground."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11958,7 +11958,7 @@
 				)
 			)
 		)
-		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic."
+		(property "Evidence" "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic."
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)

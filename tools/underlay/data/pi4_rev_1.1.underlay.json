@@ -1,7 +1,7 @@
 {
- "note": "Mounting-hole ring centres (outer-edge circle fit, source photo px after EXIF rotation), order TL,TR,BL,BR as seen in each photo. Photos: DeviceForge 20621.1 (sale/20260619_132820.jpg, sale/20260619_141254.jpg).",
+ "note": "Mounting-hole ring centres (outer-edge circle fit, source photo px after EXIF rotation), order TL,TR,BL,BR as seen in each photo. Photos: 1.1/top.jpg, 1.1/bottom.jpg.",
  "top": {
-  "photo": "20621.1/sale/20260619_132820.jpg",
+  "photo": "1.1/top.jpg",
   "rings_px": [
    [
     223.6,
@@ -43,7 +43,7 @@
   ]
  },
  "bottom": {
-  "photo": "20621.1/sale/20260619_141254.jpg",
+  "photo": "1.1/bottom.jpg",
   "rings_px": [
    [
     924.9,

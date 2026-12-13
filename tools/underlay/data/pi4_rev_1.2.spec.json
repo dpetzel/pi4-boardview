@@ -22,7 +22,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -36,7 +36,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -50,7 +50,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -64,7 +64,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1. 3V3_AUD is switched on by firmware, so 0 V until the OS boots."
    },
    "labels": {
@@ -78,7 +78,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB).",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    }
   },
@@ -89,7 +89,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB).",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    }
   },
@@ -100,7 +100,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -114,7 +114,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -128,7 +128,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -142,7 +142,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB).",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    }
   },
@@ -153,7 +153,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -167,7 +167,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -181,7 +181,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -195,7 +195,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -209,7 +209,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -223,7 +223,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). GND from the 0 R reading to ground.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). GND from the 0 R reading to ground.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -237,7 +237,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB).",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    }
   },
@@ -248,7 +248,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB).",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    }
   },
@@ -259,7 +259,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). GND from the 0 R reading to ground.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). GND from the 0 R reading to ground.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -273,7 +273,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -287,7 +287,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -301,7 +301,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -315,7 +315,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB).",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    }
   },
@@ -326,7 +326,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB).",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB).",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    }
   },
@@ -337,7 +337,7 @@
    "footprint": "TestPoint:TestPoint_Pad_D2.0mm",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
+    "Evidence": "Silk label and pad at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Net name from the official Pi 4 reduced schematic.",
     "Notes": "No published rev 1.2 readings (rpi.dpetzel.info rev 1.2 test point page is empty); see rev 1.1."
    },
    "labels": {
@@ -351,7 +351,7 @@
    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "Pads and silk (J2, RUN, GLOBAL_EN) at the rev 1.4 position on the rev 1.2 photo (20615.1, c03112, 4GB). Pin nets as rev 1.4 / reduced schematic (pin 1 square pad).",
+    "Evidence": "Pads and silk (J2, RUN, GLOBAL_EN) at the rev 1.4 position on the rev 1.2 photo (c03112, 4GB). Pin nets as rev 1.4 / reduced schematic (pin 1 square pad).",
     "Notes": "Unpopulated 3-hole header. Shorting RUN to GND holds the SoC in reset."
    },
    "labels": {
@@ -368,7 +368,7 @@
    "fields": {
     "Part": "AEL54.000",
     "Ref Source": "Assigned",
-    "Evidence": "Crystal can at the rev 1.4 position on the bottom photo (20615.1, c03112, 4GB). 54 MHz from the rev 1.4 marking (AEL54.000).",
+    "Evidence": "Crystal can at the rev 1.4 position on the bottom photo (c03112, 4GB). 54 MHz from the rev 1.4 marking (AEL54.000).",
     "Notes": "Board side: bottom. SoC reference clock. Pads 2/4 (one diagonal) GND, 1/3 crystal (measured on a rev 1.4 board)."
    },
    "labels": {
@@ -384,7 +384,7 @@
    "fields": {
     "Part": "AEL25.00",
     "Ref Source": "Assigned",
-    "Evidence": "Marking read on the top photo (20615.1): AEL25.00 4219.",
+    "Evidence": "Marking read on the top photo: AEL25.00 4219.",
     "Notes": "Board side: top, below the VL805. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known."
    }
   },
@@ -396,7 +396,7 @@
    "fields": {
     "Part": "AEL25.00",
     "Ref Source": "Assigned",
-    "Evidence": "Crystal can at the rev 1.4 position on the bottom photo (20615.1). Marking not legible; value as rev 1.4/1.5.",
+    "Evidence": "Crystal can at the rev 1.4 position on the bottom photo. Marking not legible; value as rev 1.4/1.5.",
     "Notes": "Board side: bottom, under the RAM / VL805 area, above TP5. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known."
    }
   },
@@ -425,7 +425,7 @@
    ],
    "fields": {
     "Ref Source": "Assigned",
-    "Evidence": "QFN-68 at the VL805 position (marking not legible) on the top photo (20615.1); pads line up with rev 1.4. Connections not traced."
+    "Evidence": "QFN-68 at the VL805 position (marking not legible) on the top photo; pads line up with rev 1.4. Connections not traced."
    }
   },
   {
@@ -439,7 +439,7 @@
    ],
    "fields": {
     "Ref Source": "Assigned",
-    "Evidence": "QFN-36 Ethernet PHY at the rev 1.4 position on the top photo (20615.1); pads line up. Marking not legible on this photo: part as rev 1.4 (BCM54213PE read there). Pinout not public, so pins are numbered only."
+    "Evidence": "QFN-36 Ethernet PHY at the rev 1.4 position on the top photo; pads line up. Marking not legible on this photo: part as rev 1.4 (BCM54213PE read there). Pinout not public, so pins are numbered only."
    }
   },
   {
@@ -453,7 +453,7 @@
    ],
    "fields": {
     "Ref Source": "Reduced",
-    "Evidence": "QFN-32 PMIC at the rev 1.4 position on the top photo (20615.1); marking not legible (glare). MxL7704 as on rev 1.1 and 1.4 (DA9090 only from rev 1.5)."
+    "Evidence": "QFN-32 PMIC at the rev 1.4 position on the top photo; marking not legible (glare). MxL7704 as on rev 1.1 and 1.4 (DA9090 only from rev 1.5)."
    }
   },
   {
@@ -469,7 +469,7 @@
    "unit_step": 48.26,
    "fields": {
     "Ref Source": "Assigned",
-    "Evidence": "200-ball LPDDR4 package at the rev 1.4 position on the top photo (20615.1); outline lines up. Marking not legible, so the exact part is unknown.",
+    "Evidence": "200-ball LPDDR4 package at the rev 1.4 position on the top photo; outline lines up. Marking not legible, so the exact part is unknown.",
     "Notes": "Photographed board is c03112, 4GB. Symbol uses the JEDEC 200-ball dual-channel x32 ballout (pin map from rev 1.4 Micron MT53E2G32D4NQ)."
    }
   },
@@ -484,7 +484,7 @@
    ],
    "fields": {
     "Ref Source": "Reduced",
-    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
    }
   },
   {
@@ -498,7 +498,7 @@
    ],
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
    }
   },
   {
@@ -512,7 +512,7 @@
    ],
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
    }
   },
   {
@@ -526,7 +526,7 @@
    ],
    "fields": {
     "Ref Source": "Reduced",
-    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
    }
   },
   {
@@ -540,7 +540,7 @@
    ],
    "fields": {
     "Ref Source": "Reduced",
-    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
    }
   },
   {
@@ -554,7 +554,7 @@
    ],
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
    }
   },
   {
@@ -568,7 +568,7 @@
    ],
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
    }
   },
   {
@@ -582,7 +582,7 @@
    ],
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
    }
   },
   {
@@ -596,7 +596,7 @@
    ],
    "fields": {
     "Ref Source": "Reduced",
-    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
    }
   },
   {
@@ -610,7 +610,7 @@
    ],
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
    }
   },
   {
@@ -624,7 +624,7 @@
    ],
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
    }
   },
   {
@@ -638,7 +638,7 @@
    ],
    "fields": {
     "Ref Source": "Silkscreen",
-    "Evidence": "At the rev 1.4 position on the rev 1.2 photos (20615.1); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
+    "Evidence": "At the rev 1.4 position on the rev 1.2 photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced."
    }
   }
  ]

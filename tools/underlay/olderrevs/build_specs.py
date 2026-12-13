@@ -4,7 +4,7 @@ Usage: python3 build_specs.py <fp_1.4.json (pcbnew dump of rev 1.4)> <out data d
 import json, sys, uuid
 fp14 = {f['ref']: f for f in json.load(open(sys.argv[1]))}
 OUT = sys.argv[2]
-SRC = {'1.1': ('20621.1', 'c03111, 4GB'), '1.2': ('20615.1', 'c03112, 4GB')}
+SRC = {'1.1': 'c03111, 4GB', '1.2': 'c03112, 4GB'}
 # rpi.dpetzel.info rev 1.1 test point table: powered, OS idle, resistance to GND
 R11 = {'TP1': ('5.43 V', '5.43 V', '1.26k'), 'TP2': ('5.43 V', '5.43 V', '1.26k'), 'TP3': ('5.43 V', '5.43 V', '1.25k'),
        'TP4': ('0 V', '3.32 V', '77.8k'), 'TP5': ('3.32 V', '3.32 V', '3.29k'), 'TP6': ('0 V', '0 V', '46.5k'),
@@ -23,8 +23,8 @@ PC = '../lib/pi4_common.pretty'
 
 
 def parts(rev):
-    sn, code = SRC[rev]
-    seen = 'on the rev %s photo (%s, %s)' % (rev, sn, code)
+    code = SRC[rev]
+    seen = 'on the rev %s photo (%s)' % (rev, code)
     P = []
     for t in TPS:
         f = {'Ref Source': 'Silkscreen',
@@ -46,28 +46,28 @@ def parts(rev):
                      'Notes': 'Unpopulated 3-hole header. Shorting RUN to GND holds the SoC in reset.'},
              labels={'1': 'GLOBAL_EN', '2': 'GND', '3': 'RUN_PG2'}),
         dict(ref='Y9001', lib_id='Device:Crystal_GND24', value='54MHz', footprint='Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm',
-             fields={'Part': 'AEL54.000', 'Ref Source': 'Assigned', 'Evidence': 'Crystal can at the rev 1.4 position on the bottom photo (%s, %s). 54 MHz from the rev 1.4 marking (AEL54.000).' % (sn, code),
+             fields={'Part': 'AEL54.000', 'Ref Source': 'Assigned', 'Evidence': 'Crystal can at the rev 1.4 position on the bottom photo (%s). 54 MHz from the rev 1.4 marking (AEL54.000).' % code,
                      'Notes': 'Board side: bottom. SoC reference clock. Pads 2/4 (one diagonal) GND, 1/3 crystal (measured on a rev 1.4 board).'},
              labels={'2': 'GND', '4': 'GND'}),
         dict(ref='Y9002', lib_id='Device:Crystal_GND24', value='25MHz', footprint='Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm',
-             fields={'Part': 'AEL25.00', 'Ref Source': 'Assigned', 'Evidence': 'Marking read on the top photo (%s): AEL25.00 %s.' % (sn, '1919' if rev == '1.1' else '4219'),
+             fields={'Part': 'AEL25.00', 'Ref Source': 'Assigned', 'Evidence': 'Marking read on the top photo: AEL25.00 %s.' % ('1919' if rev == '1.1' else '4219'),
                      'Notes': 'Board side: top, below the VL805. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known.'}),
         dict(ref='Y9003', lib_id='Device:Crystal_GND24', value='25MHz', footprint='Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm',
-             fields={'Part': 'AEL25.00', 'Ref Source': 'Assigned', 'Evidence': 'Crystal can at the rev 1.4 position on the bottom photo (%s). Marking not legible; value as rev 1.4/1.5.' % sn,
+             fields={'Part': 'AEL25.00', 'Ref Source': 'Assigned', 'Evidence': 'Crystal can at the rev 1.4 position on the bottom photo. Marking not legible; value as rev 1.4/1.5.',
                      'Notes': 'Board side: bottom, under the RAM / VL805 area, above TP5. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known.'}),
         dict(ref='U9001', lib_id='pi4_common:BCM2711', value='BCM2711', footprint='pi4_common:BCM2711_Outline_15x15mm', at=[279.4, 50.8],
              fields={'Ref Source': 'Assigned', 'Evidence': ('Lid text on the top photo reads BROADCOM 2711ZPKFSB06B0T TA1931 03Z-69 B3.' if rev == '1.2'
                      else 'Broadcom SoC lid at the rev 1.4 position on the top photo (lid text not legible: glare).') + ' Ballout not public, so no pins.'}),
         dict(ref='U9004', lib_id='pi4_common:VL805-Q6', value='VL805-Q6', footprint='pi4_common:QFN-68-1EP_8x8mm_P0.4mm_EP6.2x6.2mm_VL805', at=[360.68, 81.28],
              fields={'Ref Source': 'Assigned', 'Evidence': ('VLI logo and VL805 marking' if rev == '1.1' else 'QFN-68 at the VL805 position (marking not legible)')
-                     + ' on the top photo (%s); pads line up with rev 1.4. Connections not traced.' % sn}),
+                     + ' on the top photo; pads line up with rev 1.4. Connections not traced.'}),
         dict(ref='U9003', lib_id='pi4_common:BCM54213PE', value='BCM54213PE', footprint='pi4_common:QFN-36_6x6mm_P0.5mm_NoEP_BCM54213PE', at=[434.34, 60.96],
-             fields={'Ref Source': 'Assigned', 'Evidence': 'QFN-36 Ethernet PHY at the rev 1.4 position on the top photo (%s); pads line up. Marking not legible on this photo: part as rev 1.4 (BCM54213PE read there). Pinout not public, so pins are numbered only.' % sn}),
+             fields={'Ref Source': 'Assigned', 'Evidence': 'QFN-36 Ethernet PHY at the rev 1.4 position on the top photo; pads line up. Marking not legible on this photo: part as rev 1.4 (BCM54213PE read there). Pinout not public, so pins are numbered only.'}),
         dict(ref='U2', lib_id='pi4_common:MxL7704', value='MxL7704', footprint='pi4_common:QFN-32-1EP_5x5mm_P0.5mm_EP3.8x3.8mm_MxL7704', at=[508, 101.6],
-             fields={'Ref Source': 'Reduced', 'Evidence': ('MaxLinear logo and MxL7704 marking read on the top photo (%s).' % sn) if rev == '1.1'
-                     else 'QFN-32 PMIC at the rev 1.4 position on the top photo (%s); marking not legible (glare). MxL7704 as on rev 1.1 and 1.4 (DA9090 only from rev 1.5).' % sn}),
+             fields={'Ref Source': 'Reduced', 'Evidence': ('MaxLinear logo and MxL7704 marking read on the top photo.') if rev == '1.1'
+                     else 'QFN-32 PMIC at the rev 1.4 position on the top photo; marking not legible (glare). MxL7704 as on rev 1.1 and 1.4 (DA9090 only from rev 1.5).'}),
         dict(ref='U9002', lib_id='pi4_common:LPDDR4_200FBGA_x32', value='LPDDR4', footprint='Package_BGA:BGA-200_10x14.5mm_Layout12x22_P0.8x0.65mm', at=[40.64, 266.7], units=3, unit_step=48.26,
-             fields={'Ref Source': 'Assigned', 'Evidence': '200-ball LPDDR4 package at the rev 1.4 position on the top photo (%s); outline lines up. Marking not legible, so the exact part is unknown.' % sn,
+             fields={'Ref Source': 'Assigned', 'Evidence': '200-ball LPDDR4 package at the rev 1.4 position on the top photo; outline lines up. Marking not legible, so the exact part is unknown.',
                      'Notes': 'Photographed board is %s. Symbol uses the JEDEC 200-ball dual-channel x32 ballout (pin map from rev 1.4 Micron MT53E2G32D4NQ).' % code}),
     ]
     con = [('J10', 'pi4_common:Pi4_RJ45_MagJack', 'GIGABIT ETHERNET', 190.5, 335.28), ('J12', 'pi4_common:Conn_USB_A_Stack_18P', 'Conn_USB_A_Stack_18P', 210.82, 228.6),
@@ -81,7 +81,7 @@ def parts(rev):
         fpid = (f['lib'] + ':' + f['fp'])
         P.append(dict(ref=r, lib_id=lid, value=val, footprint=fpid, at=[x, y],
                       fields={'Ref Source': 'Silkscreen' if r in ('J11', 'J12', 'J14', 'J2', 'J3', 'J7', 'J8', 'J13', 'J6') else 'Reduced',
-                              'Evidence': 'At the rev 1.4 position on the rev %s photos (%s); pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced.' % (rev, sn)}))
+                              'Evidence': 'At the rev 1.4 position on the rev %s photos; pads/outline line up. Footprint and symbol as rev 1.4. Connections not traced.' % rev}))
     return P
 
 

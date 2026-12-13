@@ -58,8 +58,8 @@ above.
 Built from photos only. No rev 1.1 or 1.2 board is on hand, so nothing on these two was measured.
 
 * **Photos.**
-  * Rev 1.1: top and bottom of 20621.1 (`c03111`, 4GB).
-  * Rev 1.2: top and bottom of 20615.1 (`c03112`, 4GB).
+  * Rev 1.1: top and bottom of a `c03111` 4GB board.
+  * Rev 1.2: top and bottom of a `c03112` 4GB board.
   * These are the same photos the rpi.dpetzel.info component pages use. They are hand-held listing shots at about 30 px/mm.
 * **Underlays.** Each photo is perspective-warped onto the rev 1.4 frame through the four mounting-hole rings. Each ring centre comes from a circle fit to the ring's outer edge. The warp is exact at the holes, and 50/50 blends with the rev 1.4 underlays show no doubling. Tall parts (ports, headers, the SoC lid) lean a little in these photos (parallax), so their photo outline can sit up to about 0.5 mm off their pads. Better photos can replace these later: rerun `embed_underlays.py` with the new photos' ring fits.
 * **Parts.** Every part is at its rev 1.4 position. A part was entered only after two checks on that revision's photo:

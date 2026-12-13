@@ -18,7 +18,7 @@
    "fields": {
     "Part": "AEL25.00",
     "Ref Source": "Assigned",
-    "Evidence": "Marking read from board photo (and 20762.1 close-up): AEL25.00 1421.",
+    "Evidence": "Marking read from board photo (and a close-up): AEL25.00 1421.",
     "Notes": "Board side: top, below the VL805. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known."
    }
   },
@@ -34,7 +34,7 @@
    "fields": {
     "Part": "AEL25.00",
     "Ref Source": "Assigned",
-    "Evidence": "Marking read from board photo (and 20762.1 close-up): AEL25.00 1421.",
+    "Evidence": "Marking read from board photo (and a close-up): AEL25.00 1421.",
     "Notes": "Board side: bottom, under the RAM / VL805 area, above TP5. Which chip it clocks and which pads are GND not traced; pin 1 orientation not known."
    }
   }
